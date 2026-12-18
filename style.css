@@ -104,3 +104,12 @@
 .quiz-hint,.quiz-disclaimer{font-size:12px;color:#7a8178;margin-top:16px}
 .character-world{font:italic 16px var(--serif);color:#9a8051!important}
 @media(min-width:950px){.character-quiz-card{grid-column:span 2}}
+
+
+/* Accessibilita e rifiniture responsive */
+:where(a,button,input,textarea):focus-visible{outline:3px solid #9a8051;outline-offset:3px}
+.library-card:focus-visible,.filter-chip:focus-visible,.experience-button:focus-visible{outline-offset:4px}
+@media(max-width:1050px){.site-header{padding-inline:22px}.main-nav{gap:13px}.main-nav a{font-size:11px}}
+@media(max-width:850px){.site-header{height:70px}.menu-toggle{display:flex;align-items:center;justify-content:center;min-width:48px;min-height:48px;position:relative;z-index:102}.main-nav{display:none;position:absolute;top:70px;left:0;right:0;padding:18px 24px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;gap:12px;max-height:calc(100vh - 70px);overflow:auto}.main-nav.open{display:flex}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media(max-width:600px){.experience-grid{grid-template-columns:1fr}.activity-options{grid-template-columns:1fr}.hero h1{font-size:clamp(34px,10vw,46px)}}

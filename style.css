@@ -192,3 +192,114 @@
 .legal-page p,.legal-page li{color:var(--muted);line-height:1.75}
 .legal-page a{color:var(--forest);overflow-wrap:anywhere}
 .legal-alert{padding:16px 18px;border-left:3px solid var(--gold);background:#fffefa;color:var(--ink);font-size:14px;line-height:1.7}
+
+
+/* Homepage compatta: gerarchia più chiara e meno spazio vuoto */
+.site-header{height:68px;padding-inline:clamp(16px,4vw,56px)}
+.brand-mark{font-size:25px}
+.brand strong{font-size:17px}
+.brand small{font-size:10px;letter-spacing:1.6px}
+.main-nav{gap:clamp(10px,1.6vw,20px)}
+.main-nav a{font-size:12px}
+.hero{min-height:320px;padding:52px clamp(22px,8vw,112px)}
+.hero h1{font-size:clamp(34px,4.6vw,58px);margin-bottom:14px}
+.hero-intro{font-size:14px;line-height:1.65;margin-bottom:20px;max-width:610px}
+.primary-link{padding:10px 16px;font-size:12px}
+.section{padding:48px clamp(20px,6vw,82px)}
+.section-heading{margin-bottom:24px}
+.section-heading h2,.about-section h2{font-size:clamp(27px,3.4vw,37px);margin-bottom:8px}
+.section-heading>p:last-child{font-size:13px;line-height:1.6}
+.demiurge-feature{padding-top:38px;padding-bottom:38px}
+.demiurge-card{grid-template-columns:72px 1fr;gap:18px;padding:22px;border-radius:16px}
+.demiurge-mark{width:62px;height:62px;font-size:2.2rem}
+.demiurge-card h3{font-size:clamp(21px,2.4vw,28px);margin-bottom:8px}
+.demiurge-card p{font-size:13px;line-height:1.65;margin:8px 0}
+.demiurge-actions{margin-top:12px}
+.library-grid{gap:10px}
+.library-card{min-height:118px;padding:15px 17px}
+.library-card span{font-size:11px;margin-bottom:7px}
+.library-card b{font-size:16px;margin-bottom:4px}
+.library-card small{font-size:11px;line-height:1.4}
+.paths-grid{gap:12px}
+.path-card{min-height:205px;padding:22px}
+.path-card h3{font-size:22px;margin:12px 0 7px}
+.path-card p{font-size:12px;line-height:1.6;margin:0 0 12px}
+.articles-section{padding-top:48px;padding-bottom:48px}
+.article-tools{margin-bottom:20px}
+.search-box{height:44px}
+.filter-row{gap:6px;margin-top:12px}
+.filter-chip{font-size:11px;padding:6px 11px}
+.article-grid{gap:12px}
+.article-card{min-height:175px;padding:18px}
+.article-card h3{font-size:18px;margin:9px 0 7px}
+.article-card p{font-size:12px;line-height:1.55;margin-bottom:12px}
+.dante-feature{padding-top:48px;padding-bottom:42px}
+.dante-hero{padding:26px 30px}
+.dante-hero h3{font-size:clamp(25px,3.2vw,38px);margin:12px 0}
+.dante-hero p{font-size:12px;line-height:1.65;margin:8px 0}
+.dante-stats{margin:10px auto;font-size:11px}
+.screen-stories,.pantheon-section,.experiences-section{padding-top:46px;padding-bottom:46px}
+.series-intro-grid{gap:10px;margin-bottom:22px}
+.series-tile{min-height:165px;padding:15px}
+.series-tile strong{font-size:20px}
+.story-grid,.god-grid{gap:12px}
+.story-cover{height:112px;padding:15px}
+.story-copy{padding:16px}
+.story-copy h3{font-size:18px}
+.story-copy p{font-size:12px;line-height:1.55}
+.god-card{padding:15px}
+.god-card h3{font-size:20px}
+.experience-grid{gap:12px}
+.experience-card{min-height:230px;padding:19px}
+.experience-icon{font-size:29px;margin-bottom:10px}
+.experience-card h3{font-size:19px}
+.experience-card>p:not(.eyebrow){font-size:12px;line-height:1.55;margin-bottom:14px}
+.experiences-note{margin:-10px auto 20px}
+.quote-section{padding:48px 20px}
+.quote-section>span{font-size:62px}
+.quote-section blockquote{font-size:clamp(20px,2.7vw,26px)}
+.about-section{gap:34px}
+.about-symbol{font-size:100px}
+.about-section p:not(.eyebrow){font-size:13px;line-height:1.65}
+.site-footer{padding:28px 18px}
+.site-disclaimer{margin:1rem auto;padding:14px 16px}
+.site-disclaimer p{font-size:11px}
+@media(max-width:850px){
+ .site-header{height:66px}
+ .hero{min-height:300px;padding:46px 28px}
+ .section{padding:42px 24px}
+ .main-nav{gap:12px}
+ .library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .article-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .experience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ .site-header{height:64px}
+ .main-nav{top:64px}
+ .hero{min-height:0;padding:48px 20px 44px}
+ .hero h1{font-size:clamp(34px,9vw,43px);line-height:1.1}
+ .hero-intro{font-size:13px;line-height:1.6}
+ .section{padding:38px 17px}
+ .section-heading{margin-bottom:20px}
+ .section-heading h2,.about-section h2{font-size:29px}
+ .demiurge-feature{padding:34px 17px}
+ .demiurge-card{grid-template-columns:1fr;padding:18px;gap:10px}
+ .demiurge-mark{width:48px;height:48px;font-size:1.8rem}
+ .demiurge-card p{font-size:12px}
+ .library-grid,.article-grid,.experience-grid{grid-template-columns:1fr}
+ .library-card{min-height:0;padding:14px 16px}
+ .library-card span{margin-bottom:5px}
+ .library-card small{font-size:11px}
+ .path-card{min-height:0;padding:19px}
+ .dante-hero{padding:22px}
+ .dante-stats{gap:10px}
+ .screen-stories,.pantheon-section,.experiences-section{padding-top:38px;padding-bottom:38px}
+ .series-intro-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .series-tile{min-height:135px;padding:13px}
+ .series-tile strong{font-size:18px}
+ .experience-card{min-height:0;padding:17px}
+ .quote-section{padding:40px 18px}
+ .about-section{display:block}
+ .about-symbol{font-size:62px;margin-bottom:8px}
+ .site-footer{padding:24px 16px}
+}

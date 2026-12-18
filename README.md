@@ -1,6 +1,6 @@
 # Il Giardino di Anima Mente
 
-Una biblioteca digitale dedicata a filosofia, mitologia, letteratura, storia, cinema e serie TV, horror e mistero, pedagogia e psicologia, spiritualità.
+Una biblioteca digitale indipendente dedicata a filosofia, mitologia, letteratura, storia, cinema, serie TV, pedagogia, psicologia, scienza, alimentazione, musica e spiritualità.
 
 ## Pubblicazione con GitHub Pages
 
@@ -10,12 +10,14 @@ Una biblioteca digitale dedicata a filosofia, mitologia, letteratura, storia, ci
 4. Scegli il branch **main** e la cartella **/(root)**, poi salva.
 5. Attendi la pubblicazione: GitHub mostrerà l'indirizzo del sito nella stessa pagina.
 
-## Struttura
+## Struttura del progetto
 
-- `index.html`: homepage e navigazione.
-- `style.css`: grafica responsive.
-- `app.js`: archivio iniziale, ricerca, filtri e lettura degli articoli.
+- `index.html`: homepage, biblioteche, navigazione e sezioni.
+- `style.css`: grafica responsive, leggibilità e accessibilità.
+- `editorial.js`: articoli, approfondimenti e schede del Pantheon.
+- `app.js`: ricerca, filtri, archivio, lettura e navigazione.
+- `experiences.js`: attività interattive indipendenti (quiz, giochi, taccuino, esercizi e riflessioni).
 
 ## Nota editoriale
 
-Il progetto distingue, quando pertinente, fatti documentati, interpretazioni, tradizioni religiose, credenze spirituali e opere di finzione. I contenuti sono introduttivi e possono essere ampliati con riferimenti bibliografici e fonti specifiche.
+Il progetto distingue, quando pertinente, fatti documentati, interpretazioni, tradizioni religiose, credenze spirituali e opere di finzione. Gli articoli sono divulgativi: non sostituiscono consulenze professionali, diagnosi o indicazioni sanitarie. Le pratiche spirituali vengono presentate come tradizioni o esperienze personali, non come cure mediche.

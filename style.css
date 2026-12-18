@@ -307,3 +307,9 @@
 /* Link condivisibili e feedback accessibile nella lettura */
 .article-share{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0 18px}
 .article-share span{font-size:12px;color:var(--muted)}
+
+/* Accessibilità: salto al contenuto e stato dei risultati */
+.skip-link{position:absolute;left:12px;top:-60px;z-index:1000;background:var(--forest);color:#fff;padding:10px 14px;text-decoration:none;border-radius:4px}
+.skip-link:focus{top:10px}
+.article-count{max-width:1120px;margin:0 auto 14px;color:var(--muted);font-size:12px;text-align:right}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}

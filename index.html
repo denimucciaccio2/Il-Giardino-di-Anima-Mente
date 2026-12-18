@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263d32">
+  <meta name="description" content="Il Giardino di Anima Mente: una biblioteca digitale dedicata a filosofia, mitologia, letteratura, storia, cinema, pedagogia e spiritualità.">
+  <title>Il Giardino di Anima Mente</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Il Giardino di Anima Mente, homepage">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span><strong>Il Giardino</strong><small>di Anima Mente</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Apri il menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Navigazione principale">
+      <a href="#home">Home</a><a href="#biblioteche">Biblioteche</a><a href="#articoli">Articoli</a><a href="#chi-sono">Chi sono</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Cultura · conoscenza · interiorità</p>
+        <h1>Una biblioteca per la mente,<br><em>uno spazio per l’anima.</em></h1>
+        <p class="hero-intro">Un luogo in cui esplorare idee, civiltà, storie e domande. Dalla filosofia alla mitologia, dalla pedagogia al cinema: ogni argomento è un sentiero da percorrere con curiosità e spirito critico.</p>
+        <a class="primary-link" href="#articoli">Esplora gli articoli <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-ornament" aria-hidden="true"><span>❧</span><i></i><b>✧</b></div>
+    </section>
+
+    <section class="intro-strip">
+      <p>La conoscenza non è un punto d’arrivo: è un giardino che si coltiva, una domanda alla volta.</p>
+    </section>
+
+    <section class="section library-section" id="biblioteche">
+      <div class="section-heading">
+        <p class="eyebrow">Esplora per argomento</p>
+        <h2>Le biblioteche</h2>
+        <p>Otto percorsi per attraversare il sapere, mettere in relazione discipline diverse e approfondire ciò che ci incuriosisce.</p>
+      </div>
+      <div class="library-grid" id="libraryGrid">
+        <button class="library-card" data-filter="Filosofia e pensiero"><span>01</span><b>Filosofia e pensiero</b><small>Le idee che hanno cambiato il modo di guardare il mondo.</small></button>
+        <button class="library-card" data-filter="Mitologia e civiltà"><span>02</span><b>Mitologia e civiltà</b><small>Dei, miti, simboli e culture del mondo antico.</small></button>
+        <button class="library-card" data-filter="Letteratura"><span>03</span><b>Letteratura</b><small>Autori, opere e parole che attraversano i secoli.</small></button>
+        <button class="library-card" data-filter="Storia e cultura"><span>04</span><b>Storia e cultura</b><small>Epoche, società e trasformazioni umane.</small></button>
+        <button class="library-card" data-filter="Cinema e serie TV"><span>05</span><b>Cinema e serie TV</b><small>Personaggi, narrazioni e immaginari contemporanei.</small></button>
+        <button class="library-card" data-filter="Horror e mistero"><span>06</span><b>Horror e mistero</b><small>Paure, leggende e linguaggi del soprannaturale.</small></button>
+        <button class="library-card" data-filter="Pedagogia e psicologia"><span>07</span><b>Pedagogia e psicologia</b><small>Educazione, relazioni, sviluppo e comportamento.</small></button>
+        <button class="library-card" data-filter="Spiritualità e anima"><span>08</span><b>Spiritualità e anima</b><small>Fede, pratiche interiori e ricerca di significato.</small></button>
+      </div>
+    </section>
+
+    <section class="section articles-section" id="articoli">
+      <div class="section-heading">
+        <p class="eyebrow">Leggi e approfondisci</p>
+        <h2>La raccolta degli articoli</h2>
+        <p>Usa la ricerca o scegli una biblioteca per trovare un argomento.</p>
+      </div>
+      <div class="article-tools">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Cerca un autore, un tema, un titolo…" aria-label="Cerca articoli"></label>
+        <div class="filter-row" id="filterRow" aria-label="Filtra gli articoli">
+          <button class="filter-chip active" data-filter="Tutti">Tutti</button>
+          <button class="filter-chip" data-filter="Filosofia e pensiero">Filosofia</button>
+          <button class="filter-chip" data-filter="Mitologia e civiltà">Mitologia</button>
+          <button class="filter-chip" data-filter="Letteratura">Letteratura</button>
+          <button class="filter-chip" data-filter="Storia e cultura">Storia</button>
+          <button class="filter-chip" data-filter="Cinema e serie TV">Cinema e serie TV</button>
+          <button class="filter-chip" data-filter="Horror e mistero">Horror</button>
+          <button class="filter-chip" data-filter="Pedagogia e psicologia">Pedagogia</button>
+          <button class="filter-chip" data-filter="Spiritualità e anima">Spiritualità</button>
+        </div>
+      </div>
+      <div class="article-grid" id="articleGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>Nessun articolo trovato. Prova con un'altra parola o categoria.</p>
+    </section>
+
+    <section class="quote-section">
+      <span aria-hidden="true">“</span>
+      <blockquote>Conoscere il mondo è anche un modo per imparare a conoscere se stessi.</blockquote>
+      <p>Il Giardino di Anima Mente</p>
+    </section>
+
+    <section class="section about-section" id="chi-sono">
+      <div class="about-symbol" aria-hidden="true">❧</div>
+      <div><p class="eyebrow">Il progetto</p><h2>Un sapere che dialoga</h2>
+      <p>Il Giardino di Anima Mente nasce dal desiderio di raccogliere conoscenze e riflessioni in uno spazio accessibile, ordinato e aperto alla curiosità. Qui le discipline non sono compartimenti isolati: filosofia, storia, educazione, letteratura e spiritualità possono incontrarsi, mantenendo ciascuna il proprio linguaggio e i propri criteri.</p>
+      <p>Quando un contenuto riguarda fatti storici o conoscenze scientifiche, l’obiettivo è distinguere ciò che è documentato dalle interpretazioni, dalle tradizioni e dalle credenze.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">Il Giardino di Anima Mente</a>
+    <p>Coltivare la curiosità, custodire il pensiero.</p>
+    <small>© <span id="year"></span> Il Giardino di Anima Mente</small>
+  </footer>
+</body>
+</html>

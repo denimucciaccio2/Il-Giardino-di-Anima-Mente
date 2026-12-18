@@ -16,7 +16,10 @@ Una biblioteca digitale indipendente dedicata a filosofia, mitologia, letteratur
 - `style.css`: grafica responsive, leggibilità e accessibilità.
 - `editorial.js`: articoli, approfondimenti e schede del Pantheon.
 - `app.js`: ricerca, filtri, archivio, lettura e navigazione.
-- `experiences.js`: attività interattive indipendenti (quiz, giochi, taccuino, esercizi e riflessioni).
+- `editorial_extra.js` e `editorial_young.js`: raccolte editoriali aggiuntive.
+- `metodo-editoriale.html`: criteri di trasparenza e verifica.
+- `correzioni.html`: canale per segnalare errori e problemi di attribuzione.
+- `privacy.html` e `note-legali.html`: informazioni e limiti del progetto.
 
 ## Nota editoriale
 

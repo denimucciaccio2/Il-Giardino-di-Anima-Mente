@@ -204,6 +204,9 @@
         <article class="experience-card"><span class="experience-icon">♡</span><p class="eyebrow">Benessere psicofisico</p><h3>La bussola del benessere</h3><p>Uno spunto di riflessione sulle abitudini quotidiane, senza valutazioni personali o punteggi clinici.</p><button class="experience-button" type="button" id="startWellbeing">Apri la bussola →</button></article>
         <article class="experience-card character-quiz-card"><span class="experience-icon">✧</span><p class="eyebrow">Cinema · serie TV · identità</p><h3>Che personaggio sei?</h3><p>Un quiz tra Gossip Girl, The Vampire Diaries, Desperate Housewives, L'Imperatrice, Vikings, The Last Kingdom, Percy Jackson e La storia infinita. Scopri il personaggio che più si avvicina al tuo modo di essere.</p><button class="experience-button" type="button" id="startCharacterQuiz">Scopri il tuo personaggio →</button></article>
 <article class="experience-card"><span class="experience-icon">☾</span><p class="eyebrow">Jung · archetipi</p><h3>Quale archetipo sei?</h3><p>Madre, Eroe, Saggio, Amante, Ribelle o Creatore? Un gioco di riflessione ispirato a Jung, non un test psicologico.</p><button class="experience-button" type="button" onclick="jungTest()">Scopri il tuo archetipo →</button><div id="jungBox"></div></article>
+<article class="experience-card"><span class="experience-icon">✿</span><p class="eyebrow">Come ti senti</p><h3>Che fiore sei oggi?</h3><p>Scegli come ti senti e scopri il tuo fiore.</p><button class="experience-button" type="button" onclick="fiore('serena')">Serena</button> <button class="experience-button" type="button" onclick="fiore('stanca')">Stanca</button> <button class="experience-button" type="button" onclick="fiore('forte')">Forte</button><div id="fioreBox"></div></article>
+<article class="experience-card"><span class="experience-icon">☀</span><p class="eyebrow">Frase del giorno</p><h3>Una frase per te</h3><p>Pesca una frase che ti accompagni oggi.</p><button class="experience-button" type="button" onclick="frase()">Pesca la frase</button><div id="fraseBox"></div></article>
+<article class="experience-card"><span class="experience-icon">♡</span><p class="eyebrow">Sfida gentile</p><h3>La sfida di oggi</h3><p>Un piccolo gesto buono, per te o per qualcuno.</p><button class="experience-button" type="button" onclick="sfida()">Dammi la sfida</button><div id="sfidaBox"></div></article>
       </div>
       <div class="activity-panel" id="activityPanel" hidden aria-live="polite"><button type="button" class="activity-close" id="closeActivity" aria-label="Chiudi attività">×</button><div id="activityContent"></div></div>
     </section>
@@ -268,6 +271,11 @@ window.giardinoPaywall=function(titolo,tema){
 };
 window.sbloccaPremium=function(){var c=prompt('Inserisci il codice Premium');if(c==='GIARDINO2026'){localStorage.setItem('giardino-premium',c);alert('Premium attivo. Buona lettura! 🌿');location.reload();}else if(c)alert('Codice non valido.');};
 })();
+</script>
+<script>
+function fiore(s){var m={serena:'Sei una margherita: semplice, luminosa, vera. 🌼',stanca:'Sei una lavanda: hai bisogno di calma e profumo buono. 💜',forte:'Sei una rosa: bella e con le spine giuste. 🌹'};document.getElementById('fioreBox').innerHTML='<p><strong>'+m[s]+'</strong></p>';}
+function frase(){var f=['Fiorisci anche tu.','Un passo alla volta.','La curiosità è una porta.','Sei più forte di ieri.','Respira, sei a casa.'];document.getElementById('fraseBox').innerHTML='<p><strong>'+f[Math.floor(Math.random()*f.length)]+'</strong></p>';}
+function sfida(){var f=['Manda un grazie a qualcuno.','Bevi un bicchiere d\'acqua con calma.','Guarda il cielo per un minuto.','Fai un complimento sincero.','Canta una canzone a voce alta.'];document.getElementById('sfidaBox').innerHTML='<p><strong>'+f[Math.floor(Math.random()*f.length)]+'</strong></p>';}
 </script>
 </body>
 </html>

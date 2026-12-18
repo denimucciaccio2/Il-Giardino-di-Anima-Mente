@@ -20,7 +20,7 @@
     </a>
     <button class="menu-toggle" id="menuToggle" aria-label="Apri il menu" aria-expanded="false">☰</button>
     <nav class="main-nav" id="mainNav" aria-label="Navigazione principale">
-      <a href="#home">Home</a><a href="#biblioteche">Biblioteche</a><a href="#articoli">Articoli</a><a href="#chi-sono">Chi sono</a>
+      <a href="#home">Home</a><a href="#biblioteche">Biblioteche</a><a href="#articoli">Articoli</a><a href="#esperienze">Esperienze</a><a href="#chi-sono">Chi sono</a>
     </nav>
   </header>
 
@@ -29,7 +29,7 @@
       <div class="hero-content">
         <p class="eyebrow">Cultura · conoscenza · interiorità</p>
         <h1>Una biblioteca per la mente,<br><em>uno spazio per l’anima.</em></h1>
-        <p class="hero-intro">Un luogo in cui esplorare idee, civiltà, storie e domande. Dalla filosofia alla mitologia, dalla pedagogia al cinema: ogni argomento è un sentiero da percorrere con curiosità e spirito critico.</p>
+        <p class="hero-intro">Una biblioteca viva, da leggere ma anche da esplorare. Filosofia, miti, letteratura, storia, cinema, pedagogia e spiritualità si incontrano in articoli, piccoli test e attività interattive. Qui la curiosità diventa esperienza.</p>
         <a class="primary-link" href="#articoli">Esplora gli articoli <span aria-hidden="true">→</span></a>
       </div>
       <div class="hero-ornament" aria-hidden="true"><span>❧</span><i></i><b>✧</b></div>
@@ -81,7 +81,18 @@
       <p class="empty-state" id="emptyState" hidden>Nessun articolo trovato. Prova con un'altra parola o categoria.</p>
     </section>
 
-    <section class="quote-section">
+
+    <section class="section experiences-section" id="esperienze">
+      <div class="section-heading"><p class="eyebrow">Partecipa, sperimenta, rifletti</p><h2>Le esperienze del Giardino</h2><p>La conoscenza può diventare gioco, ascolto e scoperta. Scegli un’attività e prenditi qualche minuto per te.</p></div>
+      <div class="experience-grid">
+        <article class="experience-card"><span class="experience-icon">✦</span><p class="eyebrow">Mettiti alla prova</p><h3>Un piccolo test di cultura</h3><p>Domande su filosofia, storia, letteratura e mitologia. Non è un esame: è un modo per allenare la curiosità.</p><button class="experience-button" type="button" id="startQuiz">Inizia il test →</button></article>
+        <article class="experience-card"><span class="experience-icon">⌁</span><p class="eyebrow">Gioca con le parole</p><h3>La parola nascosta</h3><p>Un indizio, alcune lettere e una parola da scoprire. A volte basta cambiare prospettiva.</p><button class="experience-button" type="button" id="startWord">Scopri la parola →</button></article>
+        <article class="experience-card"><span class="experience-icon">◌</span><p class="eyebrow">Una pausa consapevole</p><h3>Respira con calma</h3><p>Segui un breve ritmo guidato: inspira, espira e lascia spazio a qualche istante di quiete.</p><button class="experience-button" type="button" id="startBreath">Inizia la pausa →</button></article>
+        <article class="experience-card"><span class="experience-icon">✎</span><p class="eyebrow">Scrivi per te</p><h3>Il taccuino delle riflessioni</h3><p>Una domanda per fermarti, ascoltare i pensieri e annotare ciò che desideri ricordare.</p><button class="experience-button" type="button" id="startJournal">Apri il taccuino →</button></article>
+      </div>
+      <div class="activity-panel" id="activityPanel" hidden aria-live="polite"><button type="button" class="activity-close" id="closeActivity" aria-label="Chiudi attività">×</button><div id="activityContent"></div></div>
+    </section>
+\n    <section class="quote-section">
       <span aria-hidden="true">“</span>
       <blockquote>Conoscere il mondo è anche un modo per imparare a conoscere se stessi.</blockquote>
       <p>Il Giardino di Anima Mente</p>

@@ -65,6 +65,41 @@ $("#startWellbeing")?.addEventListener("click",()=>{
  openActivity('<p class="eyebrow">Bussola personale · non diagnostica</p><h3>Come stanno le tue abitudini?</h3><p>Indica ciò che senti presente nella tua settimana. Non esiste un risultato giusto e non viene calcolato un punteggio.</p>'+qs.map((q,i)=>'<label class="wellbeing-item"><input type="checkbox" name="well" value="'+i+'"> '+esc(q)+'</label>').join("")+'<button class="activity-action" id="wellReview">Rifletti sulle risposte</button><div id="wellResult" aria-live="polite"></div>');
  $("#wellReview").onclick=()=>{const n=content.querySelectorAll('input[name="well"]:checked').length;$("#wellResult").innerHTML='<p>Hai riconosciuto '+n+' aspetti presenti nella tua settimana.</p><p>Quale piccola abitudine desideri sostenere? Se una difficoltà persiste o incide sulla vita quotidiana, parlarne con una persona di fiducia o un professionista può essere utile.</p>';};
 });
+
+/* Quiz narrativo: che personaggio sei? */
+$("#startCharacterQuiz")?.addEventListener("click",()=>{
+ const qs=[
+ ["Quando entri in un ambiente nuovo?",["Mi faccio notare","Osservo e capisco di chi fidarmi","Metto tutti a proprio agio","Seguo la curiosità"],[0,1,2,3]],
+ ["In amore cosa conta di più?",["Lealtà e intensità","Libertà e sincerità","Essere apprezzata","Complicità e protezione"],[4,3,0,2]],
+ ["Davanti a un ostacolo…",["Pianifico e controllo","Resisto con coraggio","Chiedo aiuto e collaboro","Invento una strada nuova"],[0,5,2,3]],
+ ["Quale difetto riconosci?",["Orgoglio e controllo","Impulsività","Mi carico dei problemi altrui","Mi chiudo nei miei pensieri"],[0,5,2,1]],
+ ["Quale mondo ti attira?",["Eleganza e ambizione","Mistero e sentimenti","Storia, potere e destino","Magia e avventura"],[0,4,5,3]],
+ ["Se qualcuno ti ferisce…",["Mi proteggo e non dimentico","Affronto la persona","Cerco di capire, ma pretendo rispetto","Mi allontano e ritrovo me stessa"],[1,5,4,3]],
+ ["Che cosa desideri di più?",["Realizzarmi e lasciare il segno","Amare ed essere amata per ciò che sono","Proteggere chi amo","Essere libera di scegliere"],[0,4,2,3]]
+ ];
+ const outcomes=[
+ ["Blair Waldorf","Gossip Girl","Ambiziosa, orgogliosa e determinata. Ti piace avere obiettivi e non passare inosservata. Dietro la sicurezza può esserci il desiderio di essere amata senza dover dimostrare continuamente il tuo valore."],
+ ["Elena Gilbert","The Vampire Diaries","Sensibile e riflessiva, cerchi di comprendere le persone e le conseguenze delle scelte. La tua sfida è prenderti cura anche di te stessa."],
+ ["Lynette Scavo","Desperate Housewives","Pratica e protettiva, affronti responsabilità e imprevisti. Ricorda che anche tu hai diritto a ricevere sostegno."],
+ ["Bastian Balthazar Bux","La storia infinita","Immaginativo e curioso, non ti accontenti di una sola versione del mondo. La fantasia è una porta verso nuove possibilità."],
+ ["Elisabetta d'Austria (Sissi)","L'Imperatrice","Indipendente e inquieta, senti il bisogno di uno spazio personale e di non essere definita soltanto dalle aspettative altrui."],
+ ["Uhtred di Bebbanburg","The Last Kingdom","Coraggioso e indipendente, costruisci la tua strada tra radici, scelte e desiderio di libertà."],
+ ["Annabeth Chase","Percy Jackson","Strategica e intelligente, affronti le sfide con preparazione e lucidità. La conoscenza è una delle tue risorse principali."]
+ ];
+ const scores=Array(7).fill(0);let step=0;
+ const draw=()=>{
+  const q=qs[step];
+  openActivity('<p class="eyebrow">Quiz narrativo · domanda '+(step+1)+' di '+qs.length+'</p><div class="quiz-progress"><span style="width:'+((step)/qs.length*100)+'%"></span></div><h3>'+q[0]+'</h3><div class="activity-options">'+q[1].map((v,i)=>'<button type="button" data-character-answer="'+i+'">'+v+'</button>').join("")+'</div><p class="quiz-hint">Scegli la risposta più vicina a te.</p>');
+  content.querySelectorAll("[data-character-answer]").forEach(b=>b.addEventListener("click",()=>{scores[q[2][+b.dataset.characterAnswer]]++;step++;if(step<qs.length)draw();else showResult();}));
+ };
+ const showResult=()=>{
+  const max=Math.max(...scores),idx=scores.indexOf(max),r=outcomes[idx];
+  openActivity('<p class="eyebrow">Il tuo risultato</p><h3>'+r[0]+'</h3><p class="character-world">'+r[1]+'</p><p>'+r[2]+'</p><p class="quiz-disclaimer">È un gioco culturale e narrativo, non un test psicologico né una valutazione della personalità.</p><button class="activity-action" id="retryCharacter">Rifai il quiz</button>');
+  $("#retryCharacter").onclick=()=>{scores.fill(0);step=0;draw();};
+ };
+ draw();
+});
+
 $("#startJournal")?.addEventListener("click",()=>{openActivity('<p class="eyebrow">Taccuino personale</p><h3>Che cosa desideri ricordare di oggi?</h3><textarea class="journal-input" id="journalText" placeholder="Oggi ho capito che…"></textarea><button class="activity-action" id="saveJournal">Salva su questo dispositivo</button><p id="journalFeedback"></p>');try{$("#journalText").value=localStorage.getItem("giardino-taccuino")||"";}catch(e){}$("#saveJournal").onclick=()=>{try{localStorage.setItem("giardino-taccuino",$("#journalText").value);$("#journalFeedback").textContent="Riflessione salvata in questo browser.";}catch(e){$("#journalFeedback").textContent="Salvataggio non disponibile in questo browser.";}};});
 $("#year")&&($("#year").textContent=new Date().getFullYear());
 $("#percyCrosslink")?.addEventListener("click",()=>{storyFilter="Percy Jackson";sf.forEach(x=>x.classList.toggle("active",x.dataset.storyFilter===storyFilter));renderStories();});

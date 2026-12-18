@@ -127,3 +127,9 @@
 
 /* Conteggio visibile degli articoli nelle biblioteche */
 .library-card .library-count{display:inline-block;margin-top:14px;margin-bottom:0;padding:5px 9px;border:1px solid var(--line);border-radius:999px;color:var(--forest);font:600 11px var(--sans);letter-spacing:.02em;background:rgba(255,255,255,.48)}
+
+/* Avvertenze editoriali e limiti del progetto */
+.site-disclaimer{max-width:900px;margin:1.5rem auto;padding:1.1rem 1.25rem;border:1px solid rgba(255,255,255,.28);border-radius:14px;background:rgba(255,255,255,.07);text-align:left}
+.site-disclaimer strong{display:block;margin-bottom:.5rem}
+.site-disclaimer p{margin:.45rem 0;font-size:.9rem;line-height:1.65}
+.article-disclaimer{margin-top:2rem;padding:1rem 1.1rem;border-left:3px solid var(--gold,#9b8150);background:rgba(164,139,91,.09);font-size:.9rem;line-height:1.65}

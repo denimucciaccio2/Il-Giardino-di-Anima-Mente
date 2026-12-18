@@ -28,6 +28,13 @@ modal.querySelector("#listenArticle").addEventListener("click",()=>{if(!("speech
 modal.querySelector("#stopArticle").addEventListener("click",()=>{if("speechSynthesis" in window)window.speechSynthesis.cancel();});
 modal.classList.add("open");});
 const menu=document.getElementById("menuToggle"),nav=document.getElementById("mainNav");menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false");}));
+document.querySelectorAll("[data-path]").forEach(link=>link.addEventListener("click",()=>{
+ const key=link.dataset.path;
+ const term=key==="pensiero"?"Socrate":key==="relazioni"?"Educare": "Angeli";
+ search.value=term;active="Tutti";
+ filters.forEach(b=>b.classList.toggle("active",b.dataset.filter==="Tutti"));
+ render();
+}));
 document.getElementById("year").textContent=new Date().getFullYear();render();
 /* Attività interattive del Giardino */
 (function(){

@@ -6,7 +6,8 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const base=[]; // Archivio precedente escluso su richiesta: non viene ripubblicato.
 const stories=(window.GARDEN_STORIES||[]).flat(Infinity);
 const gods=window.GARDEN_GODS||[];
-const storyArticles=stories.map(s=>({title:s.title,category:s.category||s.series,description:s.intro,body:[s.analysis,s.reflection,s.daily,"Domanda per il lettore: "+s.question,s.closing,...(s.sources?["Fonti e approfondimenti: "+s.sources]:[])],series:s.series}));
+const categoryBySeries={"Dante e la Divina Commedia":"Letteratura","Giovanni Pascoli":"Letteratura","Giovanni Verga":"Letteratura","Gabriele D'Annunzio":"Letteratura","Italo Calvino":"Letteratura","Francesco Petrarca":"Letteratura","Giovanni Boccaccio":"Letteratura","La storia infinita":"Letteratura","Il Demiurgo":"Filosofia e pensiero","Percy Jackson":"Mitologia e civiltà","L'Imperatrice":"Storia e cultura","Storia dell'innovazione e del Made in Italy":"Storia e cultura","Sapori e dissapori":"Cinema","Cinema":"Cinema","Gossip Girl":"Serie TV","Vikings":"Serie TV","The Last Kingdom":"Serie TV","Desperate Housewives":"Serie TV","The Vampire Diaries":"Serie TV","Shameless":"Serie TV","Emily in Paris":"Serie TV","Pedagogia sociale":"Pedagogia e psicologia","Didattica speciale":"Pedagogia e psicologia","Psicosomatica":"Pedagogia e psicologia","Reiki":"Spiritualità e anima","Chakra":"Spiritualità e anima","Anatomia":"Scienza e natura","Scienza dell'alimentazione":"Alimentazione e benessere","Microbiota intestinale":"Alimentazione e benessere","Benessere psicofisico":"Benessere psicofisico","Taylor Swift":"Musica","Adele":"Musica","Imagine Dragons":"Musica","Damiano David":"Musica"};
+const storyArticles=stories.map(s=>({title:s.title,category:s.category||categoryBySeries[s.series]||"Ricerca interiore",description:s.intro,body:[s.analysis,s.reflection,s.daily,"Domanda per il lettore: "+s.question,s.closing,...(s.sources?["Fonti e approfondimenti: "+s.sources]:[])],series:s.series}));
 const articles=[...base,...storyArticles];
 let active="Tutti";
 const grid=$("#articleGrid"),search=$("#searchInput"),empty=$("#emptyState"),filters=$$(".filter-chip").filter(b=>b.closest("#filterRow"));
@@ -16,6 +17,7 @@ function setFilter(v){active=v;filters.forEach(b=>b.classList.toggle("active",b.
 filters.forEach(b=>b.addEventListener("click",()=>setFilter(b.dataset.filter)));
 search?.addEventListener("input",renderArticles);
 $$(".library-card").forEach(b=>b.addEventListener("click",()=>{const f=filters.find(x=>x.dataset.filter===b.dataset.filter);if(f){setFilter(f.dataset.filter);$("#articoli").scrollIntoView({behavior:"smooth"});}}));
+$("#danteExplore")?.addEventListener("click",()=>setFilter("Letteratura"));
 grid?.addEventListener("click",e=>{const b=e.target.closest("[data-main-article]");if(!b)return;const a=articles[+b.dataset.mainArticle];modal(a.title,a.category,'<p class="article-lead">'+esc(a.description)+'</p>'+a.body.map(p=>'<p>'+esc(p)+'</p>').join(""));});
 /* Storie da guardare */
 let storyFilter="Tutte";
@@ -37,7 +39,7 @@ gg?.addEventListener("click",e=>{const b=e.target.closest("[data-god]");if(!b)re
 /* Menu e percorsi: inizializzazione robusta */
 const menu=$("#menuToggle"),nav=$("#mainNav");
 if(menu&&nav){menu.addEventListener("click",()=>{const open=!nav.classList.contains("open");nav.classList.toggle("open",open);menu.setAttribute("aria-expanded",open?"true":"false");menu.setAttribute("aria-label",open?"Chiudi il menu":"Apri il menu");});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.setAttribute("aria-label","Apri il menu");}));}
-$$("[data-path]").forEach(a=>a.addEventListener("click",()=>{const term=a.dataset.path==="pensiero"?"Socrate":a.dataset.path==="relazioni"?"Educare":"Angeli";if(search)search.value=term;setFilter("Tutti");}));
+$$("[data-path]").forEach(a=>a.addEventListener("click",()=>{const term=a.dataset.path==="pensiero"?"Il Demiurgo":a.dataset.path==="relazioni"?"Pedagogia sociale":"Benessere psicofisico";if(search)search.value=term;setFilter("Tutti");}));
 /* Esperienze */
 const panel=$("#activityPanel"),content=$("#activityContent");
 function openActivity(markup){if(!panel||!content)return;content.innerHTML=markup;panel.hidden=false;panel.scrollIntoView({behavior:"smooth",block:"center"});}
@@ -103,5 +105,6 @@ $("#startCharacterQuiz")?.addEventListener("click",()=>{
 $("#startJournal")?.addEventListener("click",()=>{openActivity('<p class="eyebrow">Taccuino personale</p><h3>Che cosa desideri ricordare di oggi?</h3><textarea class="journal-input" id="journalText" placeholder="Oggi ho capito che…"></textarea><button class="activity-action" id="saveJournal">Salva su questo dispositivo</button><p id="journalFeedback"></p>');try{$("#journalText").value=localStorage.getItem("giardino-taccuino")||"";}catch(e){}$("#saveJournal").onclick=()=>{try{localStorage.setItem("giardino-taccuino",$("#journalText").value);$("#journalFeedback").textContent="Riflessione salvata in questo browser.";}catch(e){$("#journalFeedback").textContent="Salvataggio non disponibile in questo browser.";}};});
 $("#year")&&($("#year").textContent=new Date().getFullYear());
 $("#percyCrosslink")?.addEventListener("click",()=>{storyFilter="Percy Jackson";sf.forEach(x=>x.classList.toggle("active",x.dataset.storyFilter===storyFilter));renderStories();});
+const countByCategory=articles.reduce((m,a)=>(m[a.category]=(m[a.category]||0)+1,m),{});$("#libraryGrid .library-card").forEach(card=>{const n=countByCategory[card.dataset.filter]||0;const small=card.querySelector("small");if(small)small.dataset.count=String(n);card.setAttribute("aria-label",card.querySelector("b").textContent+": "+n+" articoli");});
 renderArticles();renderStories();renderAlphabet();renderGods();
 })();

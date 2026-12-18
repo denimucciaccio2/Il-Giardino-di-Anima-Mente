@@ -6,7 +6,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const base=[]; // Archivio precedente escluso su richiesta: non viene ripubblicato.
 const stories=window.GARDEN_STORIES||[];
 const gods=window.GARDEN_GODS||[];
-const storyArticles=stories.map(s=>({title:s.title,category:s.category||s.series,description:s.intro,body:[s.analysis,s.reflection,s.daily,"Domanda per il lettore: "+s.question,s.closing],series:s.series}));
+const storyArticles=stories.map(s=>({title:s.title,category:s.category||s.series,description:s.intro,body:[s.analysis,s.reflection,s.daily,"Domanda per il lettore: "+s.question,s.closing,...(s.sources?["Fonti e approfondimenti: "+s.sources]:[])],series:s.series}));
 const articles=[...base,...storyArticles];
 let active="Tutti";
 const grid=$("#articleGrid"),search=$("#searchInput"),empty=$("#emptyState"),filters=$$(".filter-chip").filter(b=>b.closest("#filterRow"));

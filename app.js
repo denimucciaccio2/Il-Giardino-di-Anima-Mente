@@ -4,7 +4,7 @@
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const base=[]; // Archivio precedente escluso su richiesta: non viene ripubblicato.
-const stories=window.GARDEN_STORIES||[];
+const stories=(window.GARDEN_STORIES||[]).flat(Infinity);
 const gods=window.GARDEN_GODS||[];
 const storyArticles=stories.map(s=>({title:s.title,category:s.category||s.series,description:s.intro,body:[s.analysis,s.reflection,s.daily,"Domanda per il lettore: "+s.question,s.closing,...(s.sources?["Fonti e approfondimenti: "+s.sources]:[])],series:s.series}));
 const articles=[...base,...storyArticles];

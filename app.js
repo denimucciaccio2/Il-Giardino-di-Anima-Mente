@@ -18,3 +18,78 @@ search.addEventListener("input",render);
 grid.addEventListener("click",e=>{const btn=e.target.closest("[data-article]");if(!btn)return;const a=articles[Number(btn.dataset.article)];let modal=document.getElementById("articleModal");if(!modal){modal=document.createElement("div");modal.id="articleModal";modal.className="article-modal";modal.innerHTML='<div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" aria-label="Chiudi">×</button><div class="modal-content"></div></div>';document.body.appendChild(modal);modal.addEventListener("click",ev=>{if(ev.target===modal||ev.target.closest(".modal-close"))modal.classList.remove("open");});document.addEventListener("keydown",ev=>{if(ev.key==="Escape")modal.classList.remove("open");});}modal.querySelector(".modal-content").innerHTML='<p class="modal-category">'+a.category+'</p><h2 id="modalTitle">'+a.title+'</h2><p><strong>'+a.description+'</strong></p>'+a.body.map(p=>'<p>'+p+'</p>').join("");modal.classList.add("open");});
 const menu=document.getElementById("menuToggle"),nav=document.getElementById("mainNav");menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false");}));
 document.getElementById("year").textContent=new Date().getFullYear();render();
+/* Attività interattive del Giardino */
+(function(){
+ const panel=document.getElementById("activityPanel");
+ const content=document.getElementById("activityContent");
+ if(!panel||!content)return;
+ const open=(markup)=>{content.innerHTML=markup;panel.hidden=false;panel.scrollIntoView({behavior:"smooth",block:"center"});};
+ document.getElementById("closeActivity").addEventListener("click",()=>{panel.hidden=true;});
+ const questions=[
+  {q:"Quale filosofo è associato al metodo del dialogo e alla maieutica?",o:["Socrate","Epicuro","Seneca"],a:0,why:"Socrate utilizzava il dialogo e le domande per aiutare l’interlocutore a esaminare le proprie idee."},
+  {q:"Quale civiltà è legata alla nascita della democrazia ateniese?",o:["Egizia","Greca","Etrusca"],a:1,why:"La democrazia ateniese si sviluppò nell’antica Grecia, attraverso un processo storico graduale."},
+  {q:"Chi è l’eroe protagonista dell’Odissea?",o:["Enea","Achille","Odisseo"],a:2,why:"Odisseo, chiamato Ulisse nella tradizione latina, affronta il lungo viaggio di ritorno a Itaca."},
+  {q:"A quale divinità romana è spesso accostata Atena?",o:["Minerva","Venere","Diana"],a:0,why:"Minerva è la divinità romana progressivamente assimilata ad Atena."},
+  {q:"In pedagogia, ascoltare significa soprattutto…",o:["Dare subito consigli","Prestare attenzione alla persona e al contesto","Evitare le domande"],a:1,why:"L’ascolto educativo richiede osservazione, attenzione e rispetto dei tempi della persona."}
+ ];
+ document.getElementById("startQuiz").addEventListener("click",()=>{
+  let index=0,score=0;
+  function show(){
+   const q=questions[index];
+   open('<p class="eyebrow">Test di cultura · domanda '+(index+1)+' di '+questions.length+'</p><h3>'+q.q+'</h3><div class="activity-options">'+q.o.map((v,i)=>'<button type="button" data-answer="'+i+'">'+v+'</button>').join("")+'</div><div id="quizFeedback"></div>');
+   content.querySelectorAll("[data-answer]").forEach(b=>b.addEventListener("click",()=>{
+    content.querySelectorAll("[data-answer]").forEach(x=>x.disabled=true);
+    const ok=Number(b.dataset.answer)===q.a;if(ok)score++;
+    document.getElementById("quizFeedback").innerHTML='<p class="activity-feedback">'+(ok?"Risposta corretta. ":"Non proprio. ")+q.why+'</p><button class="activity-action" id="quizNext" type="button">'+(index===questions.length-1?"Vedi il risultato":"Prossima domanda →")+'</button>';
+    document.getElementById("quizNext").addEventListener("click",()=>{
+     index++;
+     if(index<questions.length)show();
+     else {
+      open('<p class="eyebrow">Il tuo risultato</p><h3>'+score+' risposte corrette su '+questions.length+'</h3><p>'+(score===questions.length?"Hai risposto correttamente a tutte le domande.":"Ogni risposta è un’occasione per imparare qualcosa di nuovo.")+'</p><button class="activity-action" id="quizAgain" type="button">Riprova il test</button>');
+      document.getElementById("quizAgain").addEventListener("click",()=>document.getElementById("startQuiz").click());
+     }
+    });
+   }));
+  }
+  show();
+ });
+ const words=[
+  {w:"CURIOSITÀ",hint:"Il desiderio di conoscere e fare domande."},
+  {w:"EMPATIA",hint:"La capacità di comprendere il vissuto dell’altro."},
+  {w:"ITACA",hint:"La meta del viaggio di ritorno di Ulisse."},
+  {w:"SAPIENZA",hint:"Conoscenza unita alla capacità di giudizio."}
+ ];
+ document.getElementById("startWord").addEventListener("click",()=>{
+  const item=words[Math.floor(Math.random()*words.length)];
+  open('<p class="eyebrow">Gioco di parole</p><h3>Qual è la parola nascosta?</h3><p>Indizio: '+item.hint+'</p><input class="word-input" id="wordGuess" type="text" autocomplete="off" placeholder="Scrivi la tua risposta"><button class="activity-action" id="checkWord" type="button">Verifica</button><div id="wordFeedback"></div>');
+  document.getElementById("checkWord").addEventListener("click",()=>{
+   const guess=document.getElementById("wordGuess").value.trim().toLocaleUpperCase("it");
+   document.getElementById("wordFeedback").innerHTML=guess===item.w?'<p class="activity-feedback">Esatto. Hai trovato la parola.</p>':'<p class="activity-feedback">Non è ancora quella. Rileggi l’indizio e riprova.</p>';
+  });
+ });
+ let breathTimer=null;
+ document.getElementById("startBreath").addEventListener("click",()=>{
+  open('<p class="eyebrow">Pausa consapevole</p><h3>Un momento per rallentare</h3><p>Segui il ritmo del cerchio: inspira mentre si espande, espira mentre si restringe. Se il ritmo non ti è comodo, torna semplicemente al tuo respiro naturale.</p><div class="breath-orb" id="breathOrb">Respira</div><p id="breathStatus" style="text-align:center">Quando sei pronta/o, avvia la pausa.</p><div style="text-align:center"><button class="activity-action" id="breathStart" type="button">Avvia · 1 minuto</button> <button class="activity-action" id="breathStop" type="button">Ferma</button></div>');
+  const orb=document.getElementById("breathOrb"),status=document.getElementById("breathStatus");
+  document.getElementById("breathStart").addEventListener("click",()=>{
+   if(breathTimer)clearInterval(breathTimer);
+   let left=60;orb.classList.add("breathing");status.textContent="Inspira ed espira senza forzare · "+left+" secondi";
+   breathTimer=setInterval(()=>{
+    left--;status.textContent=left>0?"Prenditi questo minuto · "+left+" secondi":"La pausa è terminata. Torna con calma a ciò che stavi facendo.";
+    if(left<=0){clearInterval(breathTimer);breathTimer=null;orb.classList.remove("breathing");}
+   },1000);
+  });
+  document.getElementById("breathStop").addEventListener("click",()=>{
+   if(breathTimer)clearInterval(breathTimer);breathTimer=null;orb.classList.remove("breathing");status.textContent="Pausa interrotta. Riprendi il tuo ritmo naturale.";
+  });
+ });
+ document.getElementById("startJournal").addEventListener("click",()=>{
+  open('<p class="eyebrow">Taccuino personale</p><h3>Che cosa desideri portare con te da oggi?</h3><p>Scrivi una riflessione, un pensiero o una piccola scoperta. Il testo resta salvato soltanto in questo browser.</p><textarea class="journal-input" id="journalText" placeholder="Oggi ho capito che…"></textarea><button class="activity-action" id="saveJournal" type="button">Salva nel mio browser</button><p id="journalFeedback" aria-live="polite"></p>');
+  const field=document.getElementById("journalText");
+  try{field.value=localStorage.getItem("giardino-taccuino")||"";}catch(e){}
+  document.getElementById("saveJournal").addEventListener("click",()=>{
+   try{localStorage.setItem("giardino-taccuino",field.value);document.getElementById("journalFeedback").textContent="La tua riflessione è stata salvata su questo dispositivo.";}
+   catch(e){document.getElementById("journalFeedback").textContent="Il browser non consente il salvataggio: copia il testo prima di chiudere.";}
+  });
+ });
+})();

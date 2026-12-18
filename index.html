@@ -20,7 +20,7 @@
     </a>
     <button class="menu-toggle" id="menuToggle" aria-label="Apri il menu" aria-expanded="false">☰</button>
     <nav class="main-nav" id="mainNav" aria-label="Navigazione principale">
-      <a href="#home">Home</a><a href="#biblioteche">Biblioteche</a><a href="#articoli">Articoli</a><a href="#percorsi">Percorsi</a><a href="#esperienze">Esperienze</a><a href="#chi-sono">Chi sono</a>
+      <a href="#home">Home</a><a href="#biblioteche">Biblioteche</a><a href="#articoli">Articoli</a><a href="#percorsi">Percorsi</a><a href="#storie">Storie da guardare</a><a href="#pantheon">Il Pantheon</a><a href="#esperienze">Esperienze</a><a href="#chi-sono">Chi sono</a>
     </nav>
   </header>
 
@@ -43,7 +43,7 @@
       <div class="section-heading">
         <p class="eyebrow">Esplora per argomento</p>
         <h2>Le biblioteche</h2>
-        <p>Otto percorsi per attraversare il sapere, mettere in relazione discipline diverse e approfondire ciò che ci incuriosisce.</p>
+        <p>Dodici percorsi per attraversare il sapere, mettere in relazione discipline diverse e approfondire ciò che ci incuriosisce.</p>
       </div>
       <div class="library-grid" id="libraryGrid">
         <button class="library-card" data-filter="Filosofia e pensiero"><span>01</span><b>Filosofia e pensiero</b><small>Le idee che hanno cambiato il modo di guardare il mondo.</small></button>
@@ -98,6 +98,56 @@
       <p class="empty-state" id="emptyState" hidden>Nessun articolo trovato. Prova con un'altra parola o categoria.</p>
     </section>
 
+
+
+    <section class="section screen-stories" id="storie">
+      <div class="section-heading">
+        <p class="eyebrow">Cinema · serie TV · cultura</p>
+        <h2>Storie da guardare, mondi da comprendere</h2>
+        <p>Ogni storia racconta qualcosa dell'essere umano. Ogni personaggio nasconde una domanda, un conflitto, un desiderio.</p>
+      </div>
+      <div class="series-intro-grid">
+        <button class="series-tile gossip" data-series="Gossip Girl"><span>01 · NEW YORK</span><strong>Gossip Girl</strong><small>Psicologia di un mondo privilegiato</small></button>
+        <button class="series-tile vikings" data-series="Vikings"><span>02 · MONDO NORDICO</span><strong>Vikings</strong><small>Tra fede, destino e potere</small></button>
+        <button class="series-tile kingdom" data-series="The Last Kingdom"><span>03 · INGHILTERRA MEDIEVALE</span><strong>The Last Kingdom</strong><small>Alla ricerca della propria identità</small></button>
+        <button class="series-tile desperate" data-series="Desperate Housewives"><span>04 · WISTERIA LANE</span><strong>Desperate Housewives</strong><small>I segreti di Wisteria Lane</small></button>
+        <button class="series-tile percy" data-series="Percy Jackson"><span>05 · MITOLOGIA GRECA</span><strong>Percy Jackson e gli dei dell'Olimpo</strong><small>Il mondo della mitologia</small></button>
+      </div>
+      <div class="editorial-controls">
+        <label class="search-box"><span>⌕</span><input id="storySearch" type="search" placeholder="Cerca personaggi, temi o serie…" aria-label="Cerca nelle storie"></label>
+        <div class="filter-row" id="storyFilters">
+          <button class="filter-chip active" data-story-filter="Tutte">Tutte</button>
+          <button class="filter-chip" data-story-filter="Gossip Girl">Gossip Girl</button>
+          <button class="filter-chip" data-story-filter="Vikings">Vikings</button>
+          <button class="filter-chip" data-story-filter="The Last Kingdom">The Last Kingdom</button>
+          <button class="filter-chip" data-story-filter="Desperate Housewives">Desperate Housewives</button>
+          <button class="filter-chip" data-story-filter="Percy Jackson">Percy Jackson</button>
+        </div>
+      </div>
+      <div class="story-grid" id="storyGrid" aria-live="polite"></div>
+      <p class="empty-state" id="storyEmpty" hidden>Nessuna storia trovata. Prova un altro termine.</p>
+    </section>
+    <section class="section pantheon-section" id="pantheon">
+      <div class="section-heading">
+        <p class="eyebrow">Enciclopedia digitale · mondo antico</p>
+        <h2>Il Pantheon</h2>
+        <p>Dei, miti e civiltà: dalla Grecia a Roma. Un'enciclopedia per conoscere divinità, genealogie, simboli, racconti e trasformazioni culturali.</p>
+      </div>
+      <div class="pantheon-top">
+        <label class="search-box"><span>⌕</span><input id="godSearch" type="search" placeholder="Cerca una divinità, un simbolo o una funzione…" aria-label="Cerca nel Pantheon"></label>
+        <div class="filter-row" id="godFilters">
+          <button class="filter-chip active" data-god-filter="Tutte">Tutte</button>
+          <button class="filter-chip" data-god-filter="Olimpi">Olimpi</button>
+          <button class="filter-chip" data-god-filter="Divinità romane">Divinità romane</button>
+          <button class="filter-chip" data-god-filter="Titani e primordiali">Titani e primordiali</button>
+          <button class="filter-chip" data-god-filter="Eroi e creature">Eroi e creature</button>
+        </div>
+      </div>
+      <div class="alphabet-index" id="godAlphabet" aria-label="Indice alfabetico"></div>
+      <div class="god-grid" id="godGrid" aria-live="polite"></div>
+      <p class="empty-state" id="godEmpty" hidden>Nessuna voce trovata. Prova un altro nome o simbolo.</p>
+      <p class="pantheon-note">Nota editoriale: le schede distinguono le fonti antiche, le interpretazioni degli studiosi e le reinterpretazioni moderne. Percy Jackson è narrativa contemporanea, non una fonte sulla religione greca antica.</p>
+    </section>
 
     <section class="section experiences-section" id="esperienze">
       <div class="section-heading"><p class="eyebrow">Partecipa, sperimenta, rifletti</p><h2>Le esperienze del Giardino</h2><p>La conoscenza può diventare gioco, ascolto e scoperta. Scegli un’attività e prenditi qualche minuto per te.</p></div>

@@ -235,3 +235,5 @@ window.GARDEN_STORIES.push([{"title":"528 Hz: che cosa sappiamo davvero?","serie
  };
  window.GARDEN_STORIES.flat(Infinity).forEach(a=>{if(a && !a.category && categories[a.series]) a.category=categories[a.series];});
 })();
+
+window.GARDEN_STORIES.flat(Infinity).forEach(a=>{if(a && !a.category && a.series==="Cinema") a.category="Cinema";});

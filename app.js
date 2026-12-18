@@ -18,7 +18,7 @@ filters.forEach(b=>b.addEventListener("click",()=>setFilter(b.dataset.filter)));
 search?.addEventListener("input",renderArticles);
 $$(".library-card").forEach(b=>b.addEventListener("click",()=>{const f=filters.find(x=>x.dataset.filter===b.dataset.filter);if(f){setFilter(f.dataset.filter);$("#articoli").scrollIntoView({behavior:"smooth"});}}));
 $("#danteExplore")?.addEventListener("click",()=>setFilter("Letteratura"));
-$("#demiurgeStart")?.addEventListener("click",()=>setFilter("Il Demiurgo"));
+$("#demiurgeStart")?.addEventListener("click",()=>{if(search)search.value="Demiurgo";setFilter("Filosofia e pensiero");$("#articoli")?.scrollIntoView({behavior:"smooth"});});
 grid?.addEventListener("click",e=>{const b=e.target.closest("[data-main-article]");if(!b)return;const a=articles[+b.dataset.mainArticle];modal(a.title,a.category,'<p class="article-lead">'+esc(a.description)+'</p>'+a.body.map(p=>'<p>'+esc(p)+'</p>').join(""));});
 /* Storie da guardare */
 let storyFilter="Tutte";

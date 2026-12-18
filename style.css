@@ -313,3 +313,6 @@
 .skip-link:focus{top:10px}
 .article-count{max-width:1120px;margin:0 auto 14px;color:var(--muted);font-size:12px;text-align:right}
 button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* Navigazione sempre visibile nelle pagine informative senza menu a scomparsa */
+@media(max-width:600px){.site-header-static{height:auto;min-height:70px;flex-wrap:wrap;padding:12px 16px;gap:10px}.site-header-static .main-nav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;gap:9px 14px;max-width:100%;padding:0;background:transparent;border:0}.site-header-static .main-nav a{font-size:11px}}

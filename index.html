@@ -233,5 +233,26 @@
     <small>© <span id="year"></span> Il Giardino di Anima Mente · Progetto culturale indipendente</small>
     <nav class="footer-links" aria-label="Informazioni legali"><a href="privacy.html">Privacy</a><a href="note-legali.html">Note legali e copyright</a><a href="mailto:animamenteorg@gmail.com">Contatti</a><a href="metodo-editoriale.html">Metodo editoriale</a><a href="correzioni.html">Correzioni</a><a href="articoli.html">Archivio completo</a></nav>
   </footer>
+
+<!-- CHIEDI-A-GINO -->
+<style>
+#gino-btn{position:fixed;left:14px;bottom:76px;z-index:999;background:#1b4d3e;color:#fff;border:0;border-radius:999px;padding:12px 18px;font-size:16px;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer}
+#test-btn{position:fixed;left:14px;right:14px;bottom:14px;z-index:998;background:#e9b949;color:#1b2a22;text-align:center;border-radius:999px;padding:14px;font-size:18px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+#gino-panel{position:fixed;left:14px;bottom:140px;z-index:1000;width:min(340px,calc(100vw - 28px));background:#fff;color:#1b2a22;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.3);padding:16px;display:none;font-size:16px}
+#gino-panel button{margin:4px;padding:8px 12px;border-radius:999px;border:1px solid #1b4d3e;background:#eef6f1;cursor:pointer}
+</style>
+<a id="test-btn" href="#esperienze">Fai un test gratis</a>
+<button id="gino-btn" onclick="document.getElementById('gino-panel').style.display=document.getElementById('gino-panel').style.display==='block'?'none':'block'">🌸 Chiedi a Gino</button>
+<div id="gino-panel"><strong>Ciao, sono Gino 🌿</strong><p>Ti aiuto a girare nel Giardino. Cosa cerchi?</p>
+<button onclick="ginoRispondi('test')">Un test gratis</button>
+<button onclick="ginoRispondi('articoli')">Articoli</button>
+<button onclick="ginoRispondi('denise')">Chi è Denise?</button>
+<p id="gino-risposta"></p></div>
+<script>
+function ginoRispondi(x){var r=document.getElementById('gino-risposta');
+if(x==='test')r.innerHTML='Vai alle <a href="#esperienze">Esperienze del Giardino</a>: test e giochi gratuiti.';
+else if(x==='articoli')r.innerHTML='Apri l\' <a href="articoli.html">Archivio completo</a> e cerca il tema che ami.';
+else r.innerHTML='Denise è la fondatrice del Giardino e futura pedagogista. Entra, qui fiorisci anche tu. 💚';}
+</script>
 </body>
 </html>

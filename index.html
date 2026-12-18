@@ -49,7 +49,7 @@
     <section class="hero" id="home">
       <div class="hero-content">
         <p class="eyebrow">Un luogo dove la curiosità mette radici</p>
-        <h1>Entra per curiosità.<br><em>Resta per ciò che scopri.</em></h1>
+        <h1>1.300 storie che ti cambiano.<br><em>Dante, Jung, le tue serie. Entra.</em></h1>
         <p class="hero-intro">Un archivio culturale da esplorare con calma: filosofia, storia, letteratura, pedagogia, scienza, cinema, musica e spiritualità. Scegli un argomento, cerca un articolo e segui la tua curiosità.</p>
         <a class="primary-link" href="#articoli">Scegli da dove cominciare <span aria-hidden="true">→</span></a>
       </div>
@@ -234,11 +234,9 @@
     </section>
   <section class="section" id="avvento"><div class="section-head"><p class="eyebrow">Natale nel Giardino</p><h2>Calendario dell'Avvento</h2><p>Apri una finestrella al giorno, dal 1 al 24 dicembre: una frase, una storia, un piccolo dono.</p></div><div id="avventoGrid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px"></div><div id="avventoBox"></div></section>
 <script>
-(function(){var doni=['Respira, sei a casa.','Un grazie detto a voce.','Il mare che invita a rallentare.','Una storia da leggere.','Canta a voce alta.','Guarda le stelle.','Un complimento sincero.','La luce di Daylight.','Fiorisci anche tu.','Un abbraccio vero.','La curiosità che salva.','One Day: tutto cambierà.','Il profumo del pane.','Ballare senza vergogna.','La montagna insegna.','Perdonare per liberarsi.','Ricominciare sempre.','Aiutare chi sta male.','Sognare in grande.','Il silenzio buono.','Le mani in pasta.','Ricevere un complimento.','La pioggia che lava.','Buon Natale, fiorisci anche tu.'];
+(function(){var doni=['Respira, sei a casa.','Un grazie detto a voce.','Il mare che guarisce.','Una storia da leggere.','Canta a voce alta.','Guarda le stelle.','Un complimento sincero.','La luce di Daylight.','Fiorisci anche tu.','Un abbraccio vero.','La curiosità che salva.','One Day: tutto cambierà.','Il profumo del pane.','Ballare senza vergogna.','La montagna insegna.','Perdonare per liberarsi.','Ricominciare sempre.','Aiutare chi sta male.','Sognare in grande.','Il silenzio buono.','Le mani in pasta.','Ricevere un complimento.','La pioggia che lava.','Buon Natale, fiorisci anche tu.'];
 var g=document.getElementById('avventoGrid');if(!g)return;
-var box=document.getElementById('avventoBox'),oggi=new Date(),dicembre=oggi.getMonth()===11,giorno=oggi.getDate();
-if(!dicembre){g.innerHTML='<p>Il Calendario dell’Avvento torna a dicembre.</p>';return;}
-for(var i=1;i<=24;i++){(function(n){var b=document.createElement('button');b.type='button';b.textContent=n;b.disabled=n>giorno;b.setAttribute('aria-label',b.disabled?'Finestrella '+n+', non ancora disponibile':'Apri la finestrella '+n);b.style.cssText='padding:18px;border-radius:14px;border:1px solid #c9a227;background:'+(b.disabled?'#d9ded8':'linear-gradient(135deg,#1b4d3e,#2e7d5b)')+';color:'+(b.disabled?'#68736a':'#fff')+';font-size:20px;cursor:'+(b.disabled?'not-allowed':'pointer');b.onclick=function(){if(!b.disabled)box.textContent='Finestrella '+n+': '+doni[n-1];};g.appendChild(b);})(i);}})();
+for(var i=1;i<=24;i++){(function(n){var b=document.createElement('button');b.textContent=n;b.style.cssText='padding:18px;border-radius:14px;border:1px solid #c9a227;background:linear-gradient(135deg,#1b4d3e,#2e7d5b);color:#fff;font-size:20px;cursor:pointer';b.onclick=function(){document.getElementById('avventoBox').innerHTML='<p><strong>Finestrella '+n+':</strong> '+doni[n-1]+'</p>';};g.appendChild(b);})(i);}})();
 </script>
 </main>
 
@@ -265,7 +263,23 @@ function jungStep(){var b=document.getElementById('jungBox');if(jungI>=jungQ.len
 var q=jungQ[jungI];b.innerHTML='<p>'+q[0]+'</p>'+q[1].map(function(o){return '<button class="experience-button" type="button" onclick="jungPick(\''+o[1]+'\')">'+o[0]+'</button>'}).join(' ');}
 function jungPick(a){jungS[a]=(jungS[a]||0)+1;jungI++;jungStep();}
 </script>
-
+<script>
+// Premium: primi 2 articoli di ciascun tema gratis, dal terzo inizio gratis e continuazione Premium
+(function(){
+var origModal=null;
+function premiumAttivo(){return localStorage.getItem('giardino-premium')==='GIARDINO2026';}
+function letti(){try{return JSON.parse(localStorage.getItem('giardino-letti')||'[]')}catch(e){return[]}}
+window.giardinoPaywall=function(titolo,tema){
+ if(premiumAttivo())return false;
+ var l=letti(),chiave=tema+'|'+titolo;
+ if(l.indexOf(chiave)>=0)return false;
+ var delTema=l.filter(function(x){return x.indexOf(tema+'|')===0}).length;
+ if(delTema<2){l.push(chiave);localStorage.setItem('giardino-letti',JSON.stringify(l));return false;}
+ return true;
+};
+window.sbloccaPremium=function(){var c=prompt('Inserisci il codice Premium');if(c==='GIARDINO2026'){localStorage.setItem('giardino-premium',c);alert('Premium attivo. Buona lettura! 🌿');location.reload();}else if(c)alert('Codice non valido.');};
+})();
+</script>
 <script>
 function fiore(s){var m={serena:'Sei una margherita: semplice, luminosa, vera. 🌼',stanca:'Sei una lavanda: hai bisogno di calma e profumo buono. 💜',forte:'Sei una rosa: bella e con le spine giuste. 🌹'};document.getElementById('fioreBox').innerHTML='<p><strong>'+m[s]+'</strong></p>';}
 function frase(){var f=['Fiorisci anche tu.','Un passo alla volta.','La curiosità è una porta.','Sei più forte di ieri.','Respira, sei a casa.'];document.getElementById('fraseBox').innerHTML='<p><strong>'+f[Math.floor(Math.random()*f.length)]+'</strong></p>';}

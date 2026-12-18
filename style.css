@@ -173,3 +173,10 @@
  .library-card{min-height:125px}
  .section-heading{margin-bottom:25px}
 }
+
+/* Chiarezza e accessibilità delle esperienze interattive */
+.experiences-note{max-width:850px;margin:-18px auto 28px;text-align:center;color:var(--muted);font-size:12px;line-height:1.6}
+.experience-button:focus-visible,.activity-options button:focus-visible,.activity-action:focus-visible,.activity-close:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.activity-options button:disabled{opacity:.6;cursor:default}
+@media(max-width:900px){.experience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.experience-grid{grid-template-columns:1fr}.experience-card{min-height:0}.activity-options{grid-template-columns:1fr}}

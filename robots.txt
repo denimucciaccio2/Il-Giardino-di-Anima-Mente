@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://denimucciaccio2.github.io/Il-Giardino-di-Anima-Mente/sitemap.xml

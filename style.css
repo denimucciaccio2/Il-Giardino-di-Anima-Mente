@@ -97,3 +97,10 @@
 .food-group label,.wellbeing-item{display:block;padding:7px 2px;color:var(--ink);line-height:1.5}
 .food-group input,.wellbeing-item input{accent-color:var(--forest);margin-right:8px}
 .wellbeing-item{border-bottom:1px solid var(--line)}
+
+/* Quiz narrativo sui personaggi */
+.quiz-progress{height:5px;background:#e6e9e1;border-radius:8px;overflow:hidden;margin:16px 0 24px}
+.quiz-progress span{display:block;height:100%;background:#82947d;transition:width .25s}
+.quiz-hint,.quiz-disclaimer{font-size:12px;color:#7a8178;margin-top:16px}
+.character-world{font:italic 16px var(--serif);color:#9a8051!important}
+@media(min-width:950px){.character-quiz-card{grid-column:span 2}}

@@ -16,3 +16,139 @@ window.GARDEN_STORIES.push({"title":"Born With a Broken Heart: Damiano David e l
 window.GARDEN_STORIES.push({"title":"Sapori e dissapori: il gusto di cambiare","series":"Cinema","topic":"Cinema · cucina · relazioni","intro":"Nel film Sapori e dissapori, la cucina è molto più di un luogo di lavoro: diventa uno spazio in cui si incontrano controllo, lutto, responsabilità e possibilità di cambiamento. La storia di Kate invita a riflettere su ciò che accade quando la perfezione diventa una corazza.","analysis":"Kate è una chef precisa e rigorosa, abituata a governare ogni dettaglio. La morte della sorella e l'arrivo della nipote Zoe sconvolgono il suo equilibrio: improvvisamente il lavoro non basta più a organizzare la vita. Nick, collega più spontaneo, rappresenta un modo diverso di stare in cucina e nelle relazioni. Il contrasto tra i personaggi permette di osservare due strategie: cercare sicurezza attraverso il controllo oppure accettare che gli imprevisti richiedano flessibilità. La cucina diventa un linguaggio affettivo, ma non sostituisce l'ascolto: prendersi cura di una bambina significa riconoscerne bisogni, tempi e dolore.","reflection":"Il film suggerisce che competenza e perfezionismo non coincidono sempre con il benessere. Saper fare bene il proprio lavoro è una risorsa; pretendere di controllare ogni aspetto può invece rendere difficile accogliere l'altro. La relazione tra Kate e Zoe mostra che la cura non nasce da gesti impeccabili, ma dalla disponibilità a costruire fiducia, continuità e presenza. In chiave educativa, è importante non chiedere a una persona in lutto di adattarsi immediatamente alle aspettative degli adulti: anche i bambini hanno bisogno di parole, ascolto e stabilità.","daily":"In una situazione familiare o lavorativa, prova a distinguere ciò che richiede davvero precisione da ciò che può lasciare spazio all'imprevisto. Quando qualcuno è in difficoltà, prima di offrire una soluzione chiedigli che cosa sta vivendo e di quale forma di presenza ha bisogno.","question":"Quando cerchi di tenere tutto sotto controllo, stai proteggendo ciò che ami oppure stai evitando di mostrare la tua vulnerabilità?","closing":"A volte la vita non chiede una ricetta perfetta, ma il coraggio di restare a tavola con gli altri, anche quando non sappiamo ancora che cosa dire.","sources":"Lettura culturale e pedagogica originale del film Sapori e dissapori (No Reservations, 2007), diretto da Scott Hicks. Le interpretazioni dei personaggi non costituiscono valutazioni psicologiche o diagnosi.","spoiler":"No"});
 
 window.GARDEN_STORIES.push({"title":"Il Demiurgo: chi è e perché ci aiuta a fare domande sul mondo","series":"Il Demiurgo","topic":"Filosofia e cosmologia","intro":"Una spiegazione semplice per cominciare","analysis":"Il Demiurgo è una figura del pensiero filosofico antico. La parola viene dal greco e richiama l'idea di artigiano o artefice. Nel Timeo, Platone racconta che il Demiurgo guarda a un modello perfetto e dà ordine al cosmo. Possiamo immaginarlo come un artigiano che organizza una materia già presente, seguendo un progetto. Per questo, nel pensiero di Platone, non è semplicemente qualcuno che crea tutto dal nulla.","reflection":"La domanda centrale è: perché il mondo ha una struttura? Platone usa il racconto del Demiurgo per ragionare sull'ordine, sulla regolarità e sull'armonia dell'universo. È un discorso filosofico, non una spiegazione scientifica della nascita del cosmo. E non va confuso automaticamente con il Dio creatore delle religioni monoteistiche.","daily":"Da questa figura possiamo partire per esplorare altre domande: che cosa significa creare? Che differenza c'è tra ordine e caos? Come hanno raccontato l'origine del mondo le diverse culture? Che cosa studia oggi la scienza quando osserva l'universo? Ogni disciplina offre strumenti diversi e va ascoltata nel proprio ambito.","question":"Quando osservi il mondo, ti colpisce di più la sua complessità, il suo ordine oppure il mistero della sua origine?","closing":"Il Demiurgo non è una risposta a tutte le domande: è una porta per imparare a formularle meglio.","sources":"Platone, Timeo, in particolare 28a–30c."});
+
+/* Nuovi approfondimenti per ampliare le biblioteche meno rappresentate */
+window.GARDEN_STORIES.push(
+{
+"title":"Socrate e l'arte di fare domande",
+"series":"Filosofia e pensiero","category":"Filosofia e pensiero","topic":"Filosofia · dialogo · pensiero critico",
+"intro":"Socrate non consegna un sapere già confezionato: interroga, ascolta e accompagna l'interlocutore a esaminare le proprie convinzioni.",
+"analysis":"La figura di Socrate è conosciuta soprattutto attraverso i dialoghi di Platone e le testimonianze antiche. Il suo modo di filosofare si fonda sul dialogo: una domanda mette alla prova una definizione, un esempio ne mostra i limiti e una nuova domanda invita a precisare il pensiero. La cosiddetta maieutica è spesso descritta come l'arte di aiutare l'altro a far emergere ciò che pensa, senza sostituirsi a lui. Non è una tecnica per avere sempre ragione, ma un esercizio di ricerca e responsabilità intellettuale.",
+"reflection":"Il metodo socratico è utile anche oggi quando una discussione si blocca in slogan o giudizi immediati. Chiedere che cosa intendiamo con una parola, quali ragioni sostengono un'affermazione e quali esempi potrebbero metterla in dubbio rende il confronto più serio. Il dialogo, però, richiede rispetto: fare domande non significa umiliare chi risponde.",
+"daily":"Prima di accettare una frase come vera, prova a domandarti: che cosa significa esattamente? Quali ragioni la sostengono? Esiste un esempio contrario? Questa piccola abitudine aiuta a distinguere convinzioni, prove e interpretazioni.",
+"question":"Quale convinzione personale meriterebbe una domanda in più, prima di essere considerata una certezza?",
+"closing":"Pensare non significa avere subito una risposta: a volte comincia quando impariamo a formulare la domanda giusta.",
+"sources":"Platone, Apologia di Socrate; Platone, Teeteto. Le testimonianze su Socrate sono indirette e vanno lette considerando il loro contesto."
+},
+{
+"title":"Il mito della caverna: imparare a cambiare prospettiva",
+"series":"Filosofia e pensiero","category":"Filosofia e pensiero","topic":"Platone · conoscenza · educazione",
+"intro":"Nel libro VII della Repubblica, Platone racconta di prigionieri che scambiano le ombre per la realtà. Il racconto diventa una riflessione sulla conoscenza e sull'educazione.",
+"analysis":"I prigionieri della caverna vedono soltanto ombre proiettate davanti a loro e le considerano l'intero mondo. Quando uno di loro viene liberato, il passaggio verso la luce è difficile: ciò che prima sembrava evidente deve essere ripensato. Il percorso rappresenta il movimento dalla percezione limitata alla ricerca di una conoscenza più fondata. Non è soltanto una storia sulla falsità dei sensi: è anche una riflessione sulla fatica di apprendere e sulla responsabilità di chi torna a condividere ciò che ha visto.",
+"reflection":"L'immagine della caverna può essere accostata, con cautela, alla vita contemporanea: abitudini, pregiudizi e informazioni ripetute possono diventare cornici che non mettiamo più in discussione. Uscire dalla caverna non significa credere di possedere tutta la verità, ma accettare di verificare le proprie idee e confrontarle con ragioni e prove.",
+"daily":"Quando incontri una notizia o un'opinione molto convincente, cerca la fonte, controlla il contesto e prova a individuare un punto di vista alternativo. Cambiare prospettiva non è una sconfitta: può essere un passaggio dell'apprendimento.",
+"question":"Quale idea hai modificato dopo aver incontrato informazioni o esperienze che non conoscevi?",
+"closing":"La conoscenza non è soltanto vedere qualcosa di nuovo: è anche imparare a guardare diversamente ciò che credevamo di conoscere.",
+"sources":"Platone, Repubblica, libro VII, 514a–521b."
+},
+{
+"title":"Dedalo e Icaro: il limite, il desiderio e la responsabilità",
+"series":"Mitologia e civiltà","category":"Mitologia e civiltà","topic":"Mitologia greca · libertà · prudenza",
+"intro":"Il volo di Icaro è diventato una delle immagini più note della mitologia greca: il desiderio di libertà incontra il problema del limite.",
+"analysis":"Nel racconto tradizionale, Dedalo costruisce ali con piume e cera per fuggire insieme al figlio Icaro. Prima del volo lo avverte di non salire troppo in alto e di non avvicinarsi troppo al mare. Icaro, trascinato dall'entusiasmo, si avvicina al sole: la cera si scioglie e il volo termina tragicamente. Le versioni antiche e le riscritture successive non sono identiche, ma il nucleo del racconto è rimasto potente: un'invenzione apre una possibilità e richiede anche consapevolezza dei rischi.",
+"reflection":"Il mito viene spesso ridotto a una morale contro l'ambizione. Una lettura più attenta permette di tenere insieme due aspetti: il desiderio di esplorare è una forza umana preziosa, mentre la libertà non elimina la necessità di valutare conseguenze e condizioni. Il limite non deve diventare una prigione, ma può essere una conoscenza che rende il progetto più sostenibile.",
+"daily":"Quando desideri raggiungere un obiettivo, prova a distinguere il coraggio dalla fretta. Quali competenze ti servono? Quali rischi puoi prevenire? Chi può offrirti un consiglio affidabile?",
+"question":"Come si può proteggere un grande desiderio senza rinunciare a realizzarlo?",
+"closing":"Le ali aprono il cielo; la prudenza aiuta a trasformare il volo in un viaggio possibile.",
+"sources":"Ovidio, Metamorfosi, libro VIII; Apollodoro, Biblioteca, libro III. I racconti mitologici presentano varianti."
+},
+{
+"title":"Persefone e il ritmo delle stagioni",
+"series":"Mitologia e civiltà","category":"Mitologia e civiltà","topic":"Mitologia greca · natura · cicli",
+"intro":"Il mito di Persefone e Demetra racconta il legame tra perdita, ritorno e cicli della natura, offrendo agli antichi una narrazione sul ritmo delle stagioni.",
+"analysis":"Nel racconto dell'Inno omerico a Demetra, Persefone viene condotta nel mondo sotterraneo e la madre Demetra, dea legata alla fertilità della terra, cerca la figlia. Il dolore di Demetra rende sterile la terra; l'accordo che permette a Persefone di trascorrere parte dell'anno con la madre e parte nell'oltretomba diventa una spiegazione mitica dell'alternanza tra periodi di crescita e periodi di riposo. Il mito è legato anche ai culti eleusini, sui quali le fonti antiche e gli studi moderni richiedono attenzione.",
+"reflection":"Non è una spiegazione botanica o meteorologica delle stagioni: è un racconto religioso e culturale che dà forma a esperienze umane profonde, come la separazione, l'attesa e il ritorno. Il suo valore sta anche nel modo in cui mette in relazione la vita della comunità con i ritmi della terra.",
+"daily":"Osserva un ciclo naturale vicino a te: una pianta che perde le foglie, un seme che germoglia, la luce che cambia durante l'anno. La mitologia offre immagini simboliche; la scienza studia i processi attraverso osservazioni e spiegazioni verificabili.",
+"question":"Perché molte culture hanno raccontato la natura attraverso storie di nascita, perdita e rinascita?",
+"closing":"Il mito di Persefone non sostituisce la conoscenza della natura: racconta come gli esseri umani hanno cercato di darle significato.",
+"sources":"Inno omerico a Demetra; Walter Burkert, La religione greca. Le interpretazioni dei culti eleusini sono oggetto di studio storico."
+},
+{
+"title":"La stampa a caratteri mobili e la circolazione delle idee",
+"series":"Storia e cultura","category":"Storia e cultura","topic":"Storia · innovazione · cultura",
+"intro":"La stampa europea a caratteri mobili trasformò la produzione e la circolazione dei testi. Non fu un cambiamento improvviso, ma un processo con radici e conseguenze complesse.",
+"analysis":"Nel Quattrocento Johannes Gutenberg contribuì allo sviluppo della stampa a caratteri metallici mobili in Europa. La combinazione di caratteri riutilizzabili, inchiostro adatto e pressa rese possibile produrre più copie di un testo con procedure ripetibili. La stampa non inventò la scrittura né il libro: in diverse aree del mondo esistevano già tecniche di stampa e forme di riproduzione dei testi. In Europa, tuttavia, la nuova organizzazione produttiva accelerò la disponibilità di libri, favorì reti commerciali e modificò il rapporto tra autori, lettori, istituzioni e sapere.",
+"reflection":"Le innovazioni non agiscono da sole. La loro portata dipende dai costi, dall'alfabetizzazione, dalle istituzioni, dai mercati e dalle persone che le adottano. La stampa favorì la circolazione delle idee, ma non rese automaticamente accessibile la cultura a tutti: l'accesso continuò a dipendere da condizioni economiche e sociali.",
+"daily":"Quando usi una tecnologia, prova a ricostruire non soltanto chi l'ha inventata, ma quali bisogni ha incontrato, chi ha potuto beneficiarne e quali nuove disuguaglianze o opportunità ha prodotto.",
+"question":"Quale tecnologia contemporanea potrebbe avere conseguenze culturali paragonabili, e per quali ragioni?",
+"closing":"La storia dell'innovazione è anche la storia delle comunità che scelgono come usare le nuove possibilità.",
+"sources":"Elizabeth L. Eisenstein, The Printing Press as an Agent of Change; British Library, materiali sulla storia della stampa."
+},
+{
+"title":"Il Rinascimento: riscoprire l'antico e trasformare il presente",
+"series":"Storia e cultura","category":"Storia e cultura","topic":"Storia · arte · umanesimo",
+"intro":"Il Rinascimento non fu soltanto uno stile artistico: fu una stagione complessa di trasformazioni culturali, politiche, scientifiche e sociali.",
+"analysis":"Tra Trecento e Cinquecento, in diverse città italiane e poi europee, studiosi e artisti rinnovarono l'interesse per i testi, le lingue e i modelli dell'antichità classica. L'Umanesimo valorizzò lo studio delle opere antiche e la formazione dell'essere umano, mentre le arti sperimentarono nuove soluzioni nella rappresentazione dello spazio, del corpo e della natura. Non esistette un unico Rinascimento uniforme: tempi, protagonisti e forme variarono da territorio a territorio. Corti, città, istituzioni religiose, mercanti e botteghe contribuirono in modi diversi a questo processo.",
+"reflection":"Parlare di Rinascimento come semplice riscoperta della bellezza rischia di nascondere conflitti, gerarchie e disuguaglianze del periodo. La cultura fiorì in un contesto di potere e risorse distribuite in modo diseguale. Studiare un'epoca significa tenere insieme opere, idee e condizioni concrete che ne resero possibile la produzione.",
+"daily":"Scegli un'opera rinascimentale e osserva tre aspetti: il soggetto, la tecnica e il contesto di committenza. Chiediti chi l'ha realizzata, chi l'ha finanziata e quale messaggio poteva comunicare.",
+"question":"Che cosa cambia quando osserviamo un'opera d'arte non soltanto come immagine, ma come prodotto della sua società?",
+"closing":"Il Rinascimento ci insegna che la cultura nasce dall'incontro tra studio, tecnica, immaginazione e contesto storico.",
+"sources":"Jacob Burckhardt, La civiltà del Rinascimento in Italia; Peter Burke, The Renaissance. Le periodizzazioni e le interpretazioni storiografiche variano."
+},
+{
+"title":"L'omeostasi: come il corpo mantiene il proprio equilibrio",
+"series":"Scienza e natura","category":"Scienza e natura","topic":"Biologia · fisiologia · corpo umano",
+"intro":"Il corpo non resta fermo: modifica continuamente la propria attività per mantenere condizioni interne compatibili con il funzionamento degli organi.",
+"analysis":"L'omeostasi è l'insieme dei processi con cui l'organismo regola variabili interne, come temperatura, concentrazione di glucosio e bilancio idrico. Non significa mantenere valori identici in ogni momento, ma conservarli entro intervalli compatibili con la vita. Il sistema nervoso, il sistema endocrino, i reni, il fegato, i polmoni e altri organi partecipano a queste regolazioni. Spesso intervengono meccanismi di retroazione negativa: quando una variabile si allontana dal proprio intervallo, risposte coordinate contribuiscono a riportarla verso condizioni adeguate.",
+"reflection":"L'omeostasi mostra che l'equilibrio biologico non è immobilità. È un processo dinamico, costruito attraverso scambi e aggiustamenti continui. Questa idea aiuta a comprendere perché il corpo reagisca all'ambiente, all'attività fisica, alla temperatura e all'assunzione di acqua e nutrienti.",
+"daily":"Quando studi una funzione fisiologica, chiediti quale variabile viene regolata, quali organi partecipano e quale segnale attiva la risposta. È un modo semplice per collegare anatomia e fisiologia.",
+"question":"Quale esempio quotidiano ti aiuta a capire che il corpo mantiene l'equilibrio attraverso continui cambiamenti?",
+"closing":"Il corpo è stabile non perché non cambia, ma perché sa regolare molti cambiamenti.",
+"sources":"Walter F. Boron e Emile L. Boulpaep, Medical Physiology; OpenStax, Anatomy and Physiology, capitoli sull'omeostasi."
+},
+{
+"title":"L'asse intestino-cervello: comunicazione, non semplificazioni",
+"series":"Scienza e natura","category":"Scienza e natura","topic":"Fisiologia · sistema nervoso · microbiota",
+"intro":"Intestino e cervello comunicano attraverso vie nervose, endocrine, immunitarie e metaboliche. È un campo di ricerca importante, ma non autorizza spiegazioni semplicistiche di ogni emozione.",
+"analysis":"L'espressione asse intestino-cervello descrive una rete di comunicazione bidirezionale tra apparato digerente e sistema nervoso centrale. Il nervo vago, i segnali ormonali, il sistema immunitario e i metaboliti prodotti dai microrganismi intestinali sono tra gli elementi studiati. Il microbiota può contribuire a questi scambi, ma le relazioni sono complesse e dipendono da molti fattori. Un'associazione osservata in uno studio non dimostra automaticamente che una variazione del microbiota causi un disturbo psicologico o neurologico.",
+"reflection":"Il tema è spesso presentato online con formule come 'l'intestino decide le emozioni'. È una semplificazione fuorviante. La ricerca indaga meccanismi e possibili relazioni, ma molte applicazioni cliniche richiedono ulteriori prove. Alimentazione, sonno, stress, farmaci, patologie e ambiente possono interagire in modi differenti.",
+"daily":"Quando leggi una notizia sull'intestino e il cervello, controlla se parla di studi su animali o esseri umani, se descrive un'associazione o un effetto causale e se i risultati sono stati replicati. Per sintomi persistenti è opportuno rivolgersi a professionisti sanitari.",
+"question":"Quali parole ti aiutano a distinguere una scoperta promettente da una promessa esagerata?",
+"closing":"La scienza avanza collegando i sistemi senza ridurli a una sola causa.",
+"sources":"National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), informazioni sull'apparato digerente; Cryan et al., The Microbiota-Gut-Brain Axis, Physiological Reviews, 2019."
+},
+{
+"title":"Gli angeli nelle tradizioni religiose: messaggeri e simboli",
+"series":"Spiritualità e anima","category":"Spiritualità e anima","topic":"Religioni · storia delle idee · simboli",
+"intro":"La figura dell'angelo compare in diverse tradizioni religiose, ma significati, ruoli e interpretazioni non sono identici. Confrontarli richiede attenzione alle fonti.",
+"analysis":"Nelle tradizioni ebraiche, cristiane e islamiche gli angeli sono descritti, con differenze teologiche, come esseri spirituali legati alla volontà divina e alla comunicazione tra il trascendente e il mondo umano. Nella Bibbia alcuni messaggeri annunciano eventi o trasmettono indicazioni; nella tradizione cristiana si sviluppano riflessioni sugli ordini angelici, mentre nel Corano gli angeli hanno funzioni specifiche nell'ordine voluto da Dio. Non esiste un'unica angelologia valida per tutte le religioni o per ogni epoca.",
+"reflection":"L'arte ha dato agli angeli forme visibili: ali, luce, vesti e gesti. Queste immagini sono espressioni culturali e teologiche, non descrizioni anatomiche. Anche il linguaggio contemporaneo degli angeli custodi e delle guide spirituali può avere significati devozionali o personali, che vanno distinti dalle affermazioni storiche documentabili.",
+"daily":"Quando incontri un'immagine angelica, chiediti a quale tradizione appartiene, in quale periodo è stata prodotta e quale testo o credenza intende rappresentare. Il confronto rispettoso non cancella le differenze.",
+"question":"Come cambia il significato di una figura spirituale quando passa da un testo religioso a un'opera d'arte?",
+"closing":"Gli angeli sono anche una storia di immagini, interpretazioni e domande sul rapporto tra umano e divino.",
+"sources":"Bibbia, Genesi e libri profetici; Corano; Pseudo-Dionigi Areopagita, Gerarchia celeste. Le tradizioni presentano differenze interne."
+},
+{
+"title":"La frequenza 528 Hz: tra simbolismo e prove scientifiche",
+"series":"Spiritualità e anima","category":"Spiritualità e anima","topic":"Suono · benessere · metodo scientifico",
+"intro":"La frequenza 528 Hz è spesso associata online a trasformazione e guarigione. È importante distinguere il valore simbolico di queste narrazioni dalle prove scientifiche disponibili.",
+"analysis":"528 hertz indica una frequenza sonora: 528 oscillazioni al secondo. In alcune comunità legate al benessere viene presentata come frequenza speciale, talvolta con affermazioni sulla riparazione del DNA o sulla guarigione. Queste promesse non sono supportate da prove cliniche solide e non è corretto attribuire a una singola frequenza la capacità di curare malattie. La musica e i suoni possono contribuire al rilassamento o all'esperienza emotiva di alcune persone, ma gli effetti dipendono da preferenze, contesto, volume, durata e caratteristiche individuali.",
+"reflection":"Una pratica può avere significato personale senza diventare una terapia scientificamente dimostrata. Ascoltare musica che piace può essere un'attività piacevole; non deve però sostituire cure mediche o indurre a interrompere trattamenti. La distinzione tra esperienza soggettiva, ipotesi e prova clinica protegge la libertà di scelta.",
+"daily":"Se una traccia sonora ti aiuta a rilassarti, puoi usarla a volume confortevole come accompagnamento personale. Diffida di chi promette guarigioni, risultati garantiti o sostituzione delle terapie attraverso una frequenza.",
+"question":"Come possiamo rispettare il significato personale di una pratica senza attribuirle proprietà mediche non dimostrate?",
+"closing":"Il benessere merita ascolto, ma anche parole precise: ciò che consola non è automaticamente una cura.",
+"sources":"National Center for Complementary and Integrative Health (NCCIH), risorse sulla valutazione delle pratiche complementari; principi di medicina basata sulle prove."
+},
+{
+"title":"Inside Out: dare un nome alle emozioni",
+"series":"Cinema","category":"Cinema","topic":"Cinema · emozioni · educazione",
+"intro":"Il film d'animazione Inside Out offre una rappresentazione narrativa delle emozioni e può diventare uno spunto per parlare di riconoscimento emotivo con bambini e adulti.",
+"analysis":"Attraverso personaggi che rappresentano emozioni, il film rende visibile un mondo interiore che nella vita quotidiana può essere difficile descrivere. Gioia, Tristezza, Rabbia, Paura e Disgusto sono trasformate in figure narrative con ruoli riconoscibili. La storia suggerisce che le emozioni non sono semplicemente ostacoli da eliminare: anche la tristezza può comunicare un bisogno, favorire la richiesta di aiuto e rendere possibile la vicinanza. È una metafora cinematografica, non un modello neuroscientifico letterale del cervello.",
+"reflection":"In ambito educativo, il film può aprire una conversazione: che cosa sento? Come lo riconosco nel corpo? Che cosa potrebbe aiutarmi? È importante non classificare un bambino come 'rabbioso' o 'triste' sulla base di un singolo comportamento. Si può invece ascoltare l'esperienza, dare parole alle emozioni e considerare il contesto.",
+"daily":"Dopo la visione, invita a raccontare una scena e a distinguere emozione, pensiero e comportamento. Non esistono emozioni proibite; esistono modi diversi, più o meno sicuri, di esprimerle.",
+"question":"Quale emozione è più difficile da riconoscere o comunicare, e di che cosa potrebbe avere bisogno?",
+"closing":"Dare un nome a un'emozione non la fa sparire, ma può renderla più comprensibile e condivisibile.",
+"sources":"Inside Out (2015), regia di Pete Docter, Pixar. L'interpretazione educativa è una lettura culturale del film, non una descrizione scientifica del funzionamento cerebrale."
+},
+{
+"title":"Il diavolo veste Prada: lavoro, ambizione e identità",
+"series":"Cinema","category":"Cinema","topic":"Cinema · lavoro · identità",
+"intro":"Il film permette di osservare il rapporto tra ambizione professionale, appartenenza, potere e confini personali attraverso l'ingresso di Andy nel mondo della moda.",
+"analysis":"Andy arriva in una redazione che conosce poco e si trova a lavorare per una direttrice esigente, in un ambiente regolato da codici impliciti e gerarchie. La sua trasformazione professionale mostra quanto un contesto lavorativo possa influenzare linguaggio, abitudini, relazioni e immagine di sé. Miranda Priestly è una figura di potere complessa: la sua competenza è evidente, ma il film mostra anche i costi umani di un'organizzazione che normalizza disponibilità totale e pressione costante.",
+"reflection":"La storia non propone una contrapposizione semplice tra successo e autenticità. Imparare, assumersi responsabilità e affrontare ambienti competitivi può far crescere; allo stesso tempo, è importante riconoscere quando il lavoro invade ogni spazio e quando il prezzo richiesto diventa incompatibile con i propri valori. La cultura professionale non è neutrale: premia alcuni comportamenti e può rendere invisibili altri costi.",
+"daily":"Quando valuti un'opportunità, considera competenze che puoi acquisire, condizioni concrete, rispetto dei tempi personali e possibilità di esprimere dissenso. Il successo ha significati diversi e non dovrebbe essere definito soltanto dallo sguardo degli altri.",
+"question":"Quale compromesso professionale può essere formativo e quale, invece, rischia di allontanarti dai tuoi valori?",
+"closing":"La carriera può aprire porte, ma la scelta di quali attraversare resta una parte importante della propria identità.",
+"sources":"Il diavolo veste Prada (The Devil Wears Prada, 2006), regia di David Frankel. Lettura culturale originale del film."
+}
+);

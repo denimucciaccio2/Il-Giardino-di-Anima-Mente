@@ -35,3 +35,55 @@
 .path-card a{margin-top:auto;padding-top:15px;color:var(--forest);font-size:13px;font-weight:700;text-decoration:none}
 .listen-button{border:1px solid #d6dbd1;background:#f7f5ef;color:var(--forest);padding:9px 13px;margin:6px 7px 12px 0;cursor:pointer;font:600 12px var(--sans)}
 @media(max-width:800px){.paths-grid{grid-template-columns:1fr}}
+
+/* Nuove sezioni editoriali: Storie da guardare e Il Pantheon */
+.screen-stories{background:#f4f2eb}
+.series-intro-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;max-width:1200px;margin:0 auto 34px}
+.series-tile{min-height:210px;border:0;padding:20px;text-align:left;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;transition:transform .2s}
+.series-tile:hover{transform:translateY(-4px)}
+.series-tile:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(160deg,#18231f,#314d43)}
+.series-tile.gossip:before{background:linear-gradient(145deg,#282037,#78566b 55%,#c7a6a0)}
+.series-tile.vikings:before{background:linear-gradient(145deg,#172b2d,#52665e 55%,#9a805d)}
+.series-tile.kingdom:before{background:linear-gradient(145deg,#202a35,#4b5861 55%,#a28b68)}
+.series-tile.desperate:before{background:linear-gradient(145deg,#354a3c,#8b9b70 60%,#c3a77c)}
+.series-tile.percy:before{background:linear-gradient(145deg,#173e54,#387b91 60%,#c39a61)}
+.series-tile span{font-size:9px;letter-spacing:.15em;opacity:.85}
+.series-tile strong{font:600 23px/1.1 var(--serif)}
+.series-tile small{font-size:11px;line-height:1.45;opacity:.9}
+.editorial-controls,.pantheon-top{max-width:1200px;margin:0 auto 22px}
+.story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1200px;margin:auto}
+.story-card{background:#fffefa;border:1px solid #e3e1d8;min-width:0}
+.story-cover{height:142px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;background:linear-gradient(135deg,#253b32,#71806c)}
+.story-cover span{font-size:11px;letter-spacing:.15em;text-transform:uppercase}
+.story-cover b{font:italic 24px var(--serif)}
+.cover-gossip{background:linear-gradient(135deg,#2c2238,#806078)}
+.cover-vikings{background:linear-gradient(135deg,#172b2d,#6e796b)}
+.cover-kingdom{background:linear-gradient(135deg,#27323d,#8c7758)}
+.cover-desperate{background:linear-gradient(135deg,#3b5845,#a4a879)}
+.cover-percy{background:linear-gradient(135deg,#18415a,#5791a0)}
+.story-copy{padding:21px}
+.story-copy h3{font:600 21px/1.25 var(--serif);color:var(--forest);margin:8px 0}
+.story-copy p{font-size:13px;line-height:1.65;color:var(--muted)}
+.story-copy button,.god-card button{background:transparent;border:0;border-bottom:1px solid var(--gold);padding:8px 0;color:var(--forest);font:600 12px var(--sans);cursor:pointer}
+.pantheon-section{background:#eeeee7}
+.alphabet-index{display:flex;flex-wrap:wrap;gap:6px;max-width:1200px;margin:18px auto 26px}
+.alphabet-index button{border:1px solid #d5d9ce;background:#fffefa;color:var(--forest);min-width:30px;padding:7px 9px;cursor:pointer;font:600 12px var(--sans)}
+.alphabet-index button.active,.alphabet-index button:hover{background:var(--forest);color:#fff}
+.god-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:1200px;margin:auto}
+.god-card{display:flex;gap:15px;align-items:flex-start;padding:21px;background:#fffefa;border:1px solid #e0dfd5;min-width:0}
+.god-mark{width:44px;height:44px;flex:0 0 44px;border-radius:50%;display:grid;place-items:center;background:#e8e9df;color:#6b785e;font:italic 25px var(--serif)}
+.god-card h3{font:600 23px var(--serif);color:var(--forest);margin:5px 0 2px}
+.god-card p{font-size:12px;color:var(--muted);line-height:1.5;margin:6px 0}
+.god-card .roman-name{font-weight:600;color:#9a8051}
+.pantheon-note{max-width:1000px;margin:28px auto 0;padding:16px 19px;border-left:2px solid #b69a62;background:#f8f7f1;color:#6c7168;font-size:12px;line-height:1.65}
+.god-detail{padding:8px 0;border-bottom:1px solid #e9e7df}
+.god-detail h3{font:600 19px var(--serif);color:var(--forest);margin:8px 0}
+.god-detail p{line-height:1.75;color:#50574f}
+.article-lead{font:italic 18px/1.65 var(--serif);color:#65735f}
+.spoiler-warning,.spoiler-safe{padding:9px 12px;font-size:12px;background:#f3eee4;color:#795f38}
+.reader-question{margin:24px 0;padding:18px 20px;background:#eff1e9;border-left:3px solid #9aab92}
+.reader-question p{margin-bottom:0}
+.audio-controls{margin-top:22px}
+@media(max-width:1050px){.series-intro-grid{grid-template-columns:repeat(3,1fr)}.god-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.series-intro-grid{grid-template-columns:repeat(2,1fr)}.story-grid,.god-grid{grid-template-columns:1fr}.series-tile{min-height:170px}.story-cover{height:120px}.god-card{padding:16px}}
+@media(max-width:420px){.series-intro-grid{grid-template-columns:1fr}.series-tile{min-height:145px}}

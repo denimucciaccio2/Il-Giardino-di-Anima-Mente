@@ -34,8 +34,9 @@ gf.forEach(b=>b.addEventListener("click",()=>{godFilter=b.dataset.godFilter;gf.f
 gs?.addEventListener("input",()=>{godLetter="";renderAlphabet();renderGods();});
 alphabet?.addEventListener("click",e=>{const b=e.target.closest("[data-letter]");if(!b)return;godLetter=b.dataset.letter;renderAlphabet();renderGods();});
 gg?.addEventListener("click",e=>{const b=e.target.closest("[data-god]");if(!b)return;const g=gods[+b.dataset.god];const fields=[["Genealogia",g.genealogy],["Simboli e attributi",g.symbols],["Poteri e funzioni",g.powers],["Miti principali",g.myths],["Rappresentazione artistica",g.art],["Significato culturale e simbolico",g.meaning],["Grecia e Roma: differenze",g.difference],["Curiosità storiche",g.curiosity]];modal(g.greek+" · "+g.roman,"Il Pantheon · "+g.group,'<p class="article-lead">'+esc(g.role)+'</p>'+fields.map(f=>'<section class="god-detail"><h3>'+esc(f[0])+'</h3><p>'+esc(f[1])+'</p></section>').join("")+'<p class="pantheon-note">Le tradizioni mitologiche presentano varianti: questa scheda sintetizza alcune delle versioni più note e non pretende di esaurire tutte le fonti antiche.</p>');});
-/* Menu e percorsi */
-const menu=$("#menuToggle"),nav=$("#mainNav");menu?.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));});nav?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu?.setAttribute("aria-expanded","false");}));
+/* Menu e percorsi: inizializzazione robusta */
+const menu=$("#menuToggle"),nav=$("#mainNav");
+if(menu&&nav){menu.addEventListener("click",()=>{const open=!nav.classList.contains("open");nav.classList.toggle("open",open);menu.setAttribute("aria-expanded",open?"true":"false");menu.setAttribute("aria-label",open?"Chiudi il menu":"Apri il menu");});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.setAttribute("aria-label","Apri il menu");}));}
 $$("[data-path]").forEach(a=>a.addEventListener("click",()=>{const term=a.dataset.path==="pensiero"?"Socrate":a.dataset.path==="relazioni"?"Educare":"Angeli";if(search)search.value=term;setFilter("Tutti");}));
 /* Esperienze */
 const panel=$("#activityPanel"),content=$("#activityContent");

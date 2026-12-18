@@ -22,6 +22,7 @@
   <script src="editorial_daylight.js" defer></script>
   <script src="editorial_hallelujah.js" defer></script>
   <script src="editorial_ruggeri.js" defer></script>
+  <script src="editorial_anima_nuovi.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -236,12 +237,12 @@
 
 <!-- CHIEDI-A-GINO -->
 <style>
-#gino-btn{position:fixed;left:14px;bottom:76px;z-index:999;background:#1b4d3e;color:#fff;border:0;border-radius:999px;padding:12px 18px;font-size:16px;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer}
+#gino-btn{position:fixed;left:14px;bottom:14px;z-index:999;background:#1b4d3e;color:#fff;border:0;border-radius:999px;padding:12px 18px;font-size:16px;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer}
 #test-btn{position:fixed;left:14px;right:14px;bottom:14px;z-index:998;background:#e9b949;color:#1b2a22;text-align:center;border-radius:999px;padding:14px;font-size:18px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-#gino-panel{position:fixed;left:14px;bottom:140px;z-index:1000;width:min(340px,calc(100vw - 28px));background:#fff;color:#1b2a22;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.3);padding:16px;display:none;font-size:16px}
+#gino-panel{position:fixed;left:14px;bottom:76px;z-index:1000;width:min(340px,calc(100vw - 28px));background:#fff;color:#1b2a22;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.3);padding:16px;display:none;font-size:16px}
 #gino-panel button{margin:4px;padding:8px 12px;border-radius:999px;border:1px solid #1b4d3e;background:#eef6f1;cursor:pointer}
 </style>
-<a id="test-btn" href="#esperienze">Fai un test gratis</a>
+
 <button id="gino-btn" onclick="document.getElementById('gino-panel').style.display=document.getElementById('gino-panel').style.display==='block'?'none':'block'">🌸 Chiedi a Gino</button>
 <div id="gino-panel"><strong>Ciao, sono Gino 🌿</strong><p>Ti aiuto a girare nel Giardino. Cosa cerchi?</p>
 <button onclick="ginoRispondi('test')">Un test gratis</button>

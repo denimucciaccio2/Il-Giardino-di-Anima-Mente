@@ -303,3 +303,7 @@
  .about-symbol{font-size:62px;margin-bottom:8px}
  .site-footer{padding:24px 16px}
 }
+
+/* Link condivisibili e feedback accessibile nella lettura */
+.article-share{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0 18px}
+.article-share span{font-size:12px;color:var(--muted)}

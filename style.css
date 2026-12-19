@@ -354,3 +354,18 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .library-card[data-filter="Musica"]:before{background-image:url("https://images.unsplash.com/photo-1559121060-255b8b1adc74?auto=format&fit=crop&w=1200&q=80")}
 .library-card[data-filter="Benessere psicofisico"]:before{background-image:url("https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1200&q=80")}
 .library-card[data-filter="Anima e relazioni"]:before{background-image:url("https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=1200&q=80")}
+
+/* Immagini bellissime per ogni sezione e articolo */
+.article-card{padding:0;overflow:hidden}.article-card-copy{padding:22px;display:flex;flex-direction:column;flex:1}.article-thumb{height:170px}
+.story-cover{position:relative;overflow:hidden}.story-cover-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.story-cover span,.story-cover b{position:relative;z-index:1;text-shadow:0 1px 8px #000c}
+.god-img{width:92px;height:92px;flex:0 0 92px;object-fit:cover;border-radius:14px}
+.demiurge-img{width:100%;height:100%;min-height:220px;object-fit:cover;border-radius:16px}
+.path-card{padding:0;overflow:hidden}.path-card>*{margin-left:28px;margin-right:28px}.path-card>span{margin-top:24px}.path-card>a{margin-bottom:28px}.path-img{width:100%;height:170px;object-fit:cover;margin:0!important}
+.experience-card{padding:0;overflow:hidden}.experience-card>*{margin-left:24px;margin-right:24px}.experience-card>.exp-img{margin:0;width:100%;height:150px;object-fit:cover}.experience-icon{margin-top:18px}.experience-button{margin-bottom:24px}
+.dante-hero{background:linear-gradient(120deg,#263f33d9,#526d59b8),url("https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=1400&q=80") center/cover}
+.quote-section{background:linear-gradient(#263d32d9,#263d32d9),url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1400&q=80") center/cover}
+.about-img{width:180px;height:240px;object-fit:cover;border-radius:90px 90px 16px 16px}
+.avvento-img{width:100%;height:240px;object-fit:cover;border-radius:18px;margin:18px 0}
+.archive-img{width:100%;height:230px;object-fit:cover;border-radius:14px;margin-bottom:18px}
+.site-footer{background:linear-gradient(#202f27e6,#202f27e6),url("https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1400&q=80") center/cover}
+@media(max-width:600px){.about-img{width:100%;height:200px}.god-img{width:72px;height:72px;flex-basis:72px}}

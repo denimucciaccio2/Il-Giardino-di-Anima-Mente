@@ -26,14 +26,14 @@ function renderArticles(){
  if(!grid)return;
  const q=(search?.value||"").trim().toLocaleLowerCase("it");
  const list=articles.filter(a=>(active==="Tutti"||a.category===active)&&[a.title,a.category,a.description,a.body.join(" "),a.series||""].join(" ").toLocaleLowerCase("it").includes(q));
- grid.innerHTML=list.map(a=>{
+ grid.innerHTML=list.slice(0,48).map(a=>{
   const src=categoryImages[a.category];
   const alt=categoryImageAlt[a.category]||"Immagine tematica";
   return '<article class="article-card">'+(src?'<img class="article-thumb" src="'+src+'" alt="'+esc(alt)+'" loading="lazy" decoding="async">':'')+'<div class="article-card-copy"><span class="category">'+esc(a.category)+'</span><h3>'+esc(a.title)+'</h3><p>'+esc(a.description)+'</p><button type="button" data-main-article="'+articles.indexOf(a)+'">Leggi l’articolo →</button></div></article>';
  }).join("");
  if(empty)empty.hidden=!!list.length;
  const count=$("#articleCount");
- if(count)count.textContent=list.length+" "+(list.length===1?"articolo trovato":"articoli trovati")+" · "+articles.length+" in archivio";
+ if(count)count.textContent=list.length+" "+(list.length===1?"articolo trovato":"articoli trovati")+" · "+articles.length+" in archivio"+(list.length>48?" · ne vedi 48, cerca o scegli un tema per gli altri":"");
 }
 function setFilter(v){active=v;filters.forEach(b=>b.classList.toggle("active",b.dataset.filter===v));renderArticles();}
 filters.forEach(b=>b.addEventListener("click",()=>setFilter(b.dataset.filter)));
@@ -45,7 +45,7 @@ grid?.addEventListener("click",e=>{const b=e.target.closest("[data-main-article]
 /* Storie da guardare */
 let storyFilter="Tutte";
 const sg=$("#storyGrid"),ss=$("#storySearch"),sf=$$("#storyFilters [data-story-filter]"),se=$("#storyEmpty");
-function renderStories(){if(!sg)return;const q=(ss?.value||"").trim().toLocaleLowerCase("it");const list=stories.filter(s=>(storyFilter==="Tutte"||s.series===storyFilter)&&[s.title,s.series,s.topic,s.intro,s.analysis,s.reflection].join(" ").toLocaleLowerCase("it").includes(q));sg.innerHTML=list.map(s=>'<article class="story-card"><div class="story-cover '+({"Gossip Girl":"cover-gossip","Vikings":"cover-vikings","The Last Kingdom":"cover-kingdom","Desperate Housewives":"cover-desperate","Percy Jackson":"cover-percy"}[s.series]||"")+'"><span>'+esc(s.series)+'</span><b>'+esc(s.topic)+'</b></div><div class="story-copy"><span class="category">'+esc(s.topic)+'</span><h3>'+esc(s.title)+'</h3><p>'+esc(s.intro)+'</p><button type="button" data-story="'+stories.indexOf(s)+'">Leggi l’approfondimento →</button></div></article>').join("");if(se)se.hidden=!!list.length;}
+function renderStories(){if(!sg)return;const q=(ss?.value||"").trim().toLocaleLowerCase("it");const list=stories.filter(s=>(storyFilter==="Tutte"||s.series===storyFilter)&&[s.title,s.series,s.topic,s.intro,s.analysis,s.reflection].join(" ").toLocaleLowerCase("it").includes(q));sg.innerHTML=list.slice(0,48).map(s=>'<article class="story-card"><div class="story-cover '+({"Gossip Girl":"cover-gossip","Vikings":"cover-vikings","The Last Kingdom":"cover-kingdom","Desperate Housewives":"cover-desperate","Percy Jackson":"cover-percy"}[s.series]||"")+'"><span>'+esc(s.series)+'</span><b>'+esc(s.topic)+'</b></div><div class="story-copy"><span class="category">'+esc(s.topic)+'</span><h3>'+esc(s.title)+'</h3><p>'+esc(s.intro)+'</p><button type="button" data-story="'+stories.indexOf(s)+'">Leggi l’approfondimento →</button></div></article>').join("");if(se)se.hidden=!!list.length;}
 sf.forEach(b=>b.addEventListener("click",()=>{storyFilter=b.dataset.storyFilter;sf.forEach(x=>x.classList.toggle("active",x===b));renderStories();}));
 ss?.addEventListener("input",renderStories);
 $$("[data-series]").forEach(b=>b.addEventListener("click",()=>{storyFilter=b.dataset.series;sf.forEach(x=>x.classList.toggle("active",x.dataset.storyFilter===storyFilter));renderStories();$("#storyGrid").scrollIntoView({behavior:"smooth",block:"start"});}));

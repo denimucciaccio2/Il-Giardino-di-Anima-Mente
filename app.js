@@ -39,7 +39,7 @@ function renderArticles(){
 }
 function setFilter(v){active=v;filters.forEach(b=>b.classList.toggle("active",b.dataset.filter===v));renderArticles();}
 filters.forEach(b=>b.addEventListener("click",()=>setFilter(b.dataset.filter)));
-search?.addEventListener("input",renderArticles);
+search?.addEventListener("input",()=>{if(search.value.trim()&&active!=="Tutti"){active="Tutti";filters.forEach(b=>b.classList.toggle("active",b.dataset.filter==="Tutti"));}renderArticles();});
 $$(".library-card").forEach(b=>b.addEventListener("click",()=>{const f=filters.find(x=>x.dataset.filter===b.dataset.filter);if(f){setFilter(f.dataset.filter);$("#articoli").scrollIntoView({behavior:"smooth"});}}));
 $("#danteExplore")?.addEventListener("click",()=>setFilter("Letteratura"));
 $("#demiurgeStart")?.addEventListener("click",()=>{if(search)search.value="Demiurgo";setFilter("Filosofia e pensiero");$("#articoli")?.scrollIntoView({behavior:"smooth"});});
@@ -49,7 +49,7 @@ let storyFilter="Tutte";
 const sg=$("#storyGrid"),ss=$("#storySearch"),sf=$$("#storyFilters [data-story-filter]"),se=$("#storyEmpty");
 function renderStories(){if(!sg)return;const q=(ss?.value||"").trim().toLocaleLowerCase("it");const list=stories.filter(s=>(storyFilter==="Tutte"||s.series===storyFilter)&&[s.title,s.series,s.topic,s.intro,s.analysis,s.reflection].join(" ").toLocaleLowerCase("it").includes(q));sg.innerHTML=list.slice(0,48).map(s=>'<article class="story-card"><div class="story-cover">'+(s.image?'<img class="story-cover-img" src="'+esc(s.image.src)+'" alt="'+esc(s.image.alt)+'" loading="lazy" decoding="async">':'')+'<span>'+esc(s.series)+'</span><b>'+esc(s.topic)+'</b></div><div class="story-copy"><span class="category">'+esc(s.topic)+'</span><h3>'+esc(s.title)+'</h3><p>'+esc(s.intro)+'</p><button type="button" data-story="'+stories.indexOf(s)+'">Leggi l’approfondimento →</button></div></article>').join("");if(se)se.hidden=!!list.length;}
 sf.forEach(b=>b.addEventListener("click",()=>{storyFilter=b.dataset.storyFilter;sf.forEach(x=>x.classList.toggle("active",x===b));renderStories();}));
-ss?.addEventListener("input",renderStories);
+ss?.addEventListener("input",()=>{if(ss.value.trim()&&storyFilter!=="Tutte"){storyFilter="Tutte";sf.forEach(x=>x.classList.toggle("active",x.dataset.storyFilter==="Tutte"));}renderStories();});
 $$("[data-series]").forEach(b=>b.addEventListener("click",()=>{storyFilter=b.dataset.series;sf.forEach(x=>x.classList.toggle("active",x.dataset.storyFilter===storyFilter));renderStories();$("#storyGrid").scrollIntoView({behavior:"smooth",block:"start"});}));
 sg?.addEventListener("click",e=>{const b=e.target.closest("[data-story]");if(!b)return;const s=stories[+b.dataset.story];const spoiler=s.spoiler==="Sì";history.replaceState(null,"",location.pathname+location.search+"#articolo-"+encodeURIComponent(slugify(s.title)));modal(s.title,s.series+' · '+s.topic,(spoiler?'<p class="spoiler-warning">Contiene spoiler.</p>':'<p class="spoiler-safe">Lettura senza spoiler rilevanti.</p>')+'<p class="article-lead">'+esc(s.intro)+'</p><h3>Il personaggio e il contesto</h3><p>'+esc(s.analysis)+'</p><h3>Una lettura culturale</h3><p>'+esc(s.reflection)+'</p><h3>Uno sguardo alla vita quotidiana</h3><p>'+esc(s.daily)+'</p><div class="reader-question"><b>Una domanda per te</b><p>'+esc(s.question)+'</p></div><blockquote>'+esc(s.closing)+'</blockquote>');});
 /* Il Pantheon */

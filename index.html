@@ -264,23 +264,6 @@ var q=jungQ[jungI];b.innerHTML='<p>'+q[0]+'</p>'+q[1].map(function(o){return '<b
 function jungPick(a){jungS[a]=(jungS[a]||0)+1;jungI++;jungStep();}
 </script>
 <script>
-// Premium: primi 2 articoli di ciascun tema gratis, dal terzo inizio gratis e continuazione Premium
-(function(){
-var origModal=null;
-function premiumAttivo(){return localStorage.getItem('giardino-premium')==='GIARDINO2026';}
-function letti(){try{return JSON.parse(localStorage.getItem('giardino-letti')||'[]')}catch(e){return[]}}
-window.giardinoPaywall=function(titolo,tema){
- if(premiumAttivo())return false;
- var l=letti(),chiave=tema+'|'+titolo;
- if(l.indexOf(chiave)>=0)return false;
- var delTema=l.filter(function(x){return x.indexOf(tema+'|')===0}).length;
- if(delTema<2){l.push(chiave);localStorage.setItem('giardino-letti',JSON.stringify(l));return false;}
- return true;
-};
-window.sbloccaPremium=function(){var c=prompt('Inserisci il codice Premium');if(c==='GIARDINO2026'){localStorage.setItem('giardino-premium',c);alert('Premium attivo. Buona lettura! 🌿');location.reload();}else if(c)alert('Codice non valido.');};
-})();
-</script>
-<script>
 function fiore(s){var m={serena:'Sei una margherita: semplice, luminosa, vera. 🌼',stanca:'Sei una lavanda: hai bisogno di calma e profumo buono. 💜',forte:'Sei una rosa: bella e con le spine giuste. 🌹'};document.getElementById('fioreBox').innerHTML='<p><strong>'+m[s]+'</strong></p>';}
 function frase(){var f=['Fiorisci anche tu.','Un passo alla volta.','La curiosità è una porta.','Sei più forte di ieri.','Respira, sei a casa.'];document.getElementById('fraseBox').innerHTML='<p><strong>'+f[Math.floor(Math.random()*f.length)]+'</strong></p>';}
 function sfida(){var f=['Manda un grazie a qualcuno.','Bevi un bicchiere d\'acqua con calma.','Guarda il cielo per un minuto.','Fai un complimento sincero.','Canta una canzone a voce alta.'];document.getElementById('sfidaBox').innerHTML='<p><strong>'+f[Math.floor(Math.random()*f.length)]+'</strong></p>';}

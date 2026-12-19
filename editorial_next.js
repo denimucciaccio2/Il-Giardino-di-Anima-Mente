@@ -123,3 +123,31 @@ window.GARDEN_STORIES.push(...[
 "spoiler":"No"
 }
 ]);
+
+/* Fonti e prudenza: alimentazione, Reiki e pratiche spirituali (19-12-2026) */
+(function(){
+  var CREA="CREA, Linee guida per una sana alimentazione (revisione 2018): https://www.crea.gov.it/documents/59764/0/LINEE-GUIDA+DEFINITIVO+(1).pdf";
+  var MIN="Ministero della Salute, Mangia sano: https://www.salute.gov.it/new/it/tema/nutrizione/mangia-sano";
+  var OMS="OMS, Healthy diet: https://www.who.int/news-room/fact-sheets/detail/Healthy-diet";
+  var EFSA="EFSA, Autorità europea per la sicurezza alimentare: https://www.efsa.europa.eu/it";
+  var ISSSALE="ISS, Settimana mondiale per la riduzione del consumo di sale: https://Www.Epicentro.Iss.It/cardiovascolare/SettimanaRiduzioneSale2018";
+  var NCCIH_REIKI="NCCIH (National Institutes of Health), Reiki: https://www.nccih.nih.gov/health/Reiki";
+  var NCCIH_MED="NCCIH, Meditation and Mindfulness: Effectiveness and Safety: https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety";
+  var notaCibo=" Nota: articolo divulgativo e culturale, non è una dieta né un consiglio medico o nutrizionale personale. Per consigli su misura parla con il medico o un nutrizionista.";
+  var notaSpirito=" Nota: argomento culturale e spirituale, presentato secondo la tradizione. Non è una cura e non sostituisce medico o psicologo; alcune persone dicono di sentirsi più rilassate, ma non è un effetto medico dimostrato.";
+  (window.GARDEN_STORIES||[]).flat(Infinity).forEach(function(a){
+    if(!a||!a.title)return;
+    if(a.category==="Alimentazione e benessere"||(/aliment|microbiota|digerente|digestione/i.test(a.title)&&a.category!=="Cinema"&&a.category!=="Serie TV")){
+      var s=[CREA,MIN,OMS];
+      if(/sicurezza|conservazione|etichett|frigorifero|conserve|surgelati|avanz|funghi|catena del freddo/i.test(a.title))s=[CREA,EFSA,MIN];
+      if(/sale/i.test(a.title))s=[CREA,ISSSALE,OMS];
+      a.sources="Fonti: "+s.join(" · ");
+      if(a.daily&&a.daily.indexOf("non è una dieta")<0)a.daily+=notaCibo;
+    }
+    if(/reiki|chakra|528 hz|432 hz|solfeggio|binaural|meditazione|mindfulness/i.test(a.title)){
+      var src=/reiki/i.test(a.title)?NCCIH_REIKI:NCCIH_MED;
+      a.sources="Fonti: "+src+" · Nota editoriale: tema culturale/spirituale; le affermazioni di guarigione non sono dimostrate.";
+      if(a.daily&&a.daily.indexOf("Non è una cura")<0)a.daily+=notaSpirito;
+    }
+  });
+})();

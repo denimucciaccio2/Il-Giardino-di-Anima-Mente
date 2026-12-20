@@ -369,3 +369,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .archive-img{width:100%;height:230px;object-fit:cover;border-radius:14px;margin-bottom:18px}
 .site-footer{background:linear-gradient(#202f27e6,#202f27e6),url("https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1400&q=80") center/cover}
 @media(max-width:600px){.about-img{width:100%;height:200px}.god-img{width:72px;height:72px;flex-basis:72px}}
+.ig-link{background:#7a4a6b;margin-left:8px}.ig-link:hover{background:#93597f}
+#tornaSu{position:fixed;right:16px;bottom:16px;width:48px;height:48px;border-radius:50%;border:1px solid #c9a227;background:#1b4d3e;color:#fff;font-size:22px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s;z-index:40;box-shadow:0 4px 14px #0003}
+#tornaSu.show{opacity:1;pointer-events:auto}
+@media(max-width:600px){.ig-link{margin-left:0;margin-top:10px}#tornaSu{right:12px;bottom:12px;width:44px;height:44px}}

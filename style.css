@@ -396,3 +396,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .featured-reading-card button{margin-top:auto;padding:0 0 5px;border:0;border-bottom:1px solid #b69a62;background:transparent;color:#263d32;font:600 12px Arial,sans-serif;cursor:pointer}
 .featured-reading-card button:hover{color:#82947d}
 @media(max-width:700px){.featured-reading-grid{grid-template-columns:1fr}.featured-reading-card{min-height:0}}
+
+
+/* Navigazione progressiva degli archivi */
+.load-more-button{display:block;margin:28px auto 0;padding:12px 22px;border:1px solid var(--forest);background:transparent;color:var(--forest);font:600 12px var(--sans);cursor:pointer;transition:background .2s,color .2s}
+.load-more-button:hover{background:var(--forest);color:#fff}
+.load-more-button[hidden]{display:none}
+.article-count{max-width:1180px;margin:0 auto 18px;color:var(--muted);font-size:12px;text-align:center}
+.empty-state{max-width:680px;margin:22px auto;padding:24px;background:var(--paper);border:1px solid var(--line);line-height:1.6}
+@media(max-width:600px){.load-more-button{width:100%;max-width:320px}}

@@ -9,7 +9,7 @@
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Il Giardino di Anima Mente">
-  <meta property="og:description" content="Un giardino non è soltanto un luogo. È ciò che impariamo a custodire. Storie, Dante, Jung, serie, canzoni e test gratuiti, in parole semplici.">
+  <meta property="og:description" content="Un giardino non è soltanto un luogo. È ciò che impariamo a custodire. Un progetto culturale indipendente dedicato a conoscenza, pensiero critico e storie.">
   <meta property="og:url" content="https://denimucciaccio2.github.io/Il-Giardino-di-Anima-Mente/">
   <meta name="author" content="Denise Mucciaccio">
   <title>Il Giardino di Anima Mente</title>
@@ -26,7 +26,17 @@
   <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="stylesheet" href="style.css?v=20261220">
                                         <script>
-  window.addEventListener('load',function(){var files=["editorial.js", "editorial_extra.js", "editorial_young.js", "editorial_next.js", "editorial_anima_narcisismo.js", "editorial_daylight.js", "editorial_hallelujah.js", "editorial_ruggeri.js", "editorial_anima_nuovi.js", "editorial_oitnb.js", "editorial_jung.js", "editorial_dh.js", "editorial_letteratura_en.js", "editorial_dragons.js", "editorial_canzoni.js", "editorial_scarface.js", "pantheon.js", "images.js?v=20261219", "app.js?v=20261219d"];var i=0;function next(){if(i>=files.length)return;var s=document.createElement('script');s.src=files[i++];s.onload=next;s.onerror=next;document.body.appendChild(s);}if('requestIdleCallback'in window){requestIdleCallback(next,{timeout:600});}else{setTimeout(next,200);}});
+  // Carica i dati dopo il parsing HTML: download paralleli, esecuzione in ordine.
+  document.addEventListener('DOMContentLoaded',function(){
+    var files=["editorial.js","editorial_extra.js","editorial_young.js","editorial_next.js","editorial_anima_narcisismo.js","editorial_daylight.js","editorial_hallelujah.js","editorial_ruggeri.js","editorial_anima_nuovi.js","editorial_oitnb.js","editorial_jung.js","editorial_dh.js","editorial_letteratura_en.js","editorial_dragons.js","editorial_canzoni.js","editorial_scarface.js","pantheon.js","images.js?v=20261220","app.js?v=20261220"];
+    files.forEach(function(file){
+      var script=document.createElement('script');
+      script.src=file;
+      script.async=false;
+      script.onerror=function(){console.error('Impossibile caricare il file del Giardino:',file);};
+      document.body.appendChild(script);
+    });
+  });
   </script>
 </head>
 <body>
@@ -47,7 +57,7 @@
       <div class="hero-content">
         <p class="eyebrow">Un luogo dove la curiosità mette radici</p>
         <h1>Un giardino non è soltanto un luogo.<br><em>È ciò che impariamo a custodire.</em></h1>
-        <p class="hero-intro">Storie, Dante, Jung, le tue serie, le canzoni e test gratuiti, in parole semplici. Qui fiorisci anche tu.</p>
+        <p class="hero-intro">Filosofia, letteratura, pedagogia, mitologia, scienza, spiritualità, musica e storie da interpretare. Un percorso culturale da esplorare con curiosità e spirito critico.</p>
         <a class="primary-link" href="#articoli">Entra nel Giardino <span aria-hidden="true">→</span></a> <a class="primary-link ig-link" href="https://www.instagram.com/il_giardino_di_anima_mente_/" target="_blank" rel="noopener">📷 Seguici su Instagram</a>
       </div>
       <figure class="hero-visual">
@@ -136,7 +146,7 @@
       </div>
       <p class="article-count" id="articleCount" role="status" aria-live="polite"></p>
       <div class="article-grid" id="articleGrid" aria-live="polite"></div>
-      <p class="empty-state" id="emptyState" hidden>Nessun articolo trovato. Prova con un'altra parola o categoria.</p>
+      <p class="empty-state" id="emptyState" hidden>La biblioteca si sta caricando. Se gli articoli non compaiono, consulta l’archivio completo.</p>
     </section>
 
 

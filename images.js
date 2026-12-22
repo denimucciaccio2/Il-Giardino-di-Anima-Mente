@@ -11,5 +11,5 @@ window.gardenImageFor=function(title,category,series,counter){
  var pool=window.GARDEN_IMAGE_POOLS[category]||window.GARDEN_IMAGE_POOLS["Scienza e natura"];
  var n=(counter&&counter[category])||0;
  if(counter){var tries=0;while(counter._seen[pool[n%pool.length]]&&tries<pool.length){n++;tries++;}counter[category]=n+1;counter._seen[pool[n%pool.length]]=1;}
- return {src:pool[n%pool.length],alt:"Immagine luminosa e coerente con il tema: "+category};
+ return {src:pool[n%pool.length],alt:""};
 };

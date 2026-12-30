@@ -420,3 +420,22 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .hero .secondary-link:hover{background:#e9eee6}
 @media(max-width:900px){.manifesto-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.manifesto-grid{grid-template-columns:1fr}.manifesto-card{min-height:0;padding:20px}.manifesto-links{align-items:flex-start;flex-direction:column;gap:12px}.hero .secondary-link{margin-left:0}}
+
+
+/* Restyling 30 dicembre 2026: più bello, semplice e guidato */
+html{overflow-x:hidden}body{font-size:17px;background:linear-gradient(180deg,#f7f5ef,#eef2e9 45%,#f7f5ef)}
+img{max-width:100%}.site-header{box-shadow:0 6px 24px rgba(38,61,50,.07);backdrop-filter:blur(10px)}
+.hero{min-height:620px;padding-top:76px;padding-bottom:76px;background:radial-gradient(circle at 88% 18%,rgba(182,154,98,.28),transparent 30%),radial-gradient(ellipse at 82% 55%,#d9e4d2 0,transparent 38%),linear-gradient(115deg,#fbf8ef 0,#edf2e7 58%,#dfe9da 100%)}
+.hero:before{content:"";position:absolute;inset:18px;border:1px solid rgba(182,154,98,.45);border-radius:28px;pointer-events:none}
+.hero-content{max-width:760px}.hero .eyebrow{color:#7a6234;font-size:12px}.hero h1{font-size:clamp(40px,6vw,72px);line-height:1.08;letter-spacing:-1px;text-wrap:balance}.hero h1 em{color:#52755d}
+.hero-intro{font-size:19px;line-height:1.65;color:#435248}.hero-intro strong{color:var(--forest)}
+.hero-guide{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 28px}.hero-guide li{display:flex;align-items:center;gap:9px;padding:9px 13px;background:rgba(255,254,250,.82);border:1px solid #d8dfd2;border-radius:999px;color:var(--forest);font-size:14px;font-weight:600}.hero-guide b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--gold);color:#fff;font-size:13px}
+.primary-link,.hero .secondary-link,.ig-link{border-radius:999px;min-height:50px;justify-content:center;font-size:15px;font-weight:700;box-shadow:0 10px 24px rgba(38,61,50,.16)}
+.hero .secondary-link{background:rgba(255,254,250,.75)}.primary-link:hover,.hero .secondary-link:hover{transform:translateY(-2px)}
+.hero-visual img{border-radius:28px;box-shadow:0 24px 55px rgba(38,61,50,.22);border:6px solid rgba(255,254,250,.75)}
+.section{padding-top:72px;padding-bottom:72px}.section-heading h2,.about-section h2{text-wrap:balance;line-height:1.15}.section-heading>p:last-child{font-size:17px;line-height:1.65}
+.orientation-card,.featured-reading-card,.manifesto-card,.library-card,.path-card,.experience-card,.article-card,.god-card{border-radius:22px;box-shadow:0 12px 32px rgba(38,61,50,.08);overflow:hidden}
+.orientation-card{padding:28px;background:linear-gradient(160deg,#fffefa,#eef3e9)}.orientation-card h3{font-size:25px}.orientation-card p{font-size:15px;line-height:1.6}.orientation-card b{font-size:14px;color:#7a6234}
+button,input,select,textarea{font:inherit}input[type=search],input[type=text]{min-height:50px;border-radius:999px!important;padding-left:18px!important}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(182,154,98,.75);outline-offset:3px}
+@media(max-width:700px){body{font-size:16px}.hero{min-height:0;padding:48px 22px 54px}.hero:before{inset:10px;border-radius:22px}.hero h1{font-size:clamp(36px,11vw,48px)}.hero-intro{font-size:18px}.hero-guide{display:grid}.hero-guide li{justify-content:flex-start}.primary-link,.hero .secondary-link,.ig-link{display:flex;width:100%;margin:10px 0 0}.section{padding:54px 20px}.section-heading{text-align:left}.orientation-card{padding:22px}}
